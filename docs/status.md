@@ -42,16 +42,20 @@ Nothing. The rollout is complete and every pack meets the >=95 % bar on its chec
 screens. Both known Sonic Jam dumps are byte-identical (CRC32 `8B4A63F9`), so
 `sonic-jam.gcpack` covers either.
 
-## Before making the repository public
+## Repository
 
-As of 2026-12-17 the repository is private. Its history was squashed into one
-commit on 2026-12-17 (older commits named the original ROM dump files) and the
-repository re-created, so only the v0.1.2 release remains on GitHub;
+The repository was made public on 2026-12-17, with `docs/social-preview.png`
+as its social preview. Its history was squashed into one commit that day
+(older commits named the original ROM dump files) and the repository
+re-created, so only the v0.1.2 release remains on GitHub;
 [CHANGELOG.md](../CHANGELOG.md) still describes v0.1.0 and v0.1.1.
 
-- Upload `docs/social-preview.png` in **Settings → General → Social preview**.
-- Switch the repository to public, so the README's Releases and Issues links
-  work for everyone.
+The social preview can only be set on a public repository (or a private one
+that already had an image): **Settings → General → Social preview**, below
+"Template repository".
+
+## Follow-ups
+
 - Optional: fix Sonic Jam's two open issues (above) in the desktop Colourizer.
 - The Unreleased changelog entry (scenarios by CRC-32) needs a COMplete
   release newer than v0.2.1; name that version in the next release's notes.
