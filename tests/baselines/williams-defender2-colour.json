@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "300": {"coverage": 100.0, "pens": "05598E68", "ramps": {"humanoid": 537, "mountain": 10798, "ship": 1088, "space": 18815, "stargate": 592, "text": 170}, "rgba": "A5F5DDD3", "seam": 0, "strays": 0},
+    "600": {"coverage": 100.0, "pens": "D729D761", "ramps": {"baiter": 1258, "blast": 6163, "humanoid": 25, "lander": 1102, "laser": 16, "mountain": 10611, "ship": 41, "shot": 14, "space": 11986, "stargate": 614, "text": 170}, "rgba": "58424AD7", "seam": 0, "strays": 1},
+    "750": {"coverage": 100.0, "pens": "B7EA8CF4", "ramps": {"space": 24674, "text": 7326}, "rgba": "4E580CC3", "seam": 0, "strays": 0}
+  },
+  "issues": [
+    {"kind": "stray", "at": "28,52", "box": [28, 52, 28, 52], "worst": 1, "frames": [400, 500]},
+    {"kind": "stray", "at": "59,86", "box": [59, 86, 59, 86], "worst": 1, "frames": [600]}
+  ]
+}

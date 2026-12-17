@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "1700": {"coverage": 100.0, "pens": "48627472", "ramps": {"logo": 32000}, "rgba": "84B436BC", "seam": 0, "strays": 0},
+    "2700": {"coverage": 100.0, "pens": "E34D539D", "ramps": {"city-lights": 12175, "font": 880, "signal": 1193, "skyline": 351, "title-sky": 17401}, "rgba": "ED3FFE76", "seam": 34, "strays": 1},
+    "2900": {"coverage": 100.0, "pens": "7EDB58F6", "ramps": {"batman": 7332, "clear": 4202, "menu": 14161, "robin": 6139, "street": 166}, "rgba": "B3D5D37B", "seam": 0, "strays": 7},
+    "3200": {"coverage": 100.0, "pens": "8BEEDFB0", "ramps": {"font": 2634, "hud": 1736, "menu-bats": 25397, "skyline": 2233}, "rgba": "59F152F7", "seam": 0, "strays": 0},
+    "3500": {"coverage": 100.0, "pens": "F60F3A6C", "ramps": {"clear": 27904, "font": 3506, "skyline": 590}, "rgba": "AA58B00C", "seam": 0, "strays": 0},
+    "4300": {"coverage": 100.0, "pens": "FE43E57E", "ramps": {"batman": 1011, "clear": 420, "hockey-thug": 930, "hud": 704, "metal": 369, "museum": 13061, "punk": 521, "skyline": 676, "street": 14308}, "rgba": "B00A4EC5", "seam": 94, "strays": 1}
+  },
+  "issues": [
+    {"kind": "stray", "at": "43,37", "box": [43, 37, 44, 39], "worst": 1, "frames": [2200, 2700]},
+    {"kind": "stray", "at": "63,86", "box": [63, 86, 63, 86], "worst": 1, "frames": [2900]},
+    {"kind": "stray", "at": "196,98", "box": [196, 98, 196, 98], "worst": 1, "frames": [2900]},
+    {"kind": "stray", "at": "197,115", "box": [197, 115, 198, 116], "worst": 1, "frames": [2900]},
+    {"kind": "stray", "at": "169,123", "box": [169, 123, 169, 123], "worst": 1, "frames": [2900]},
+    {"kind": "stray", "at": "185,124", "box": [185, 124, 185, 124], "worst": 1, "frames": [2900]},
+    {"kind": "stray", "at": "196,61", "box": [196, 61, 198, 63], "worst": 1, "frames": [3600, 3700, 3800, 3900, 4000, 4100, 4200, 4300]},
+    {"kind": "seam", "at": "113,55", "box": [113, 55, 118, 56], "worst": 12, "frames": [3600, 3700, 3900, 4000, 4200, 4300]},
+    {"kind": "seam", "at": "111,120", "box": [111, 120, 124, 130], "worst": 40, "frames": [3600, 3700, 3900, 4000, 4100, 4200, 4300]},
+    {"kind": "seam", "at": "56,130", "box": [56, 130, 57, 137], "worst": 16, "frames": [3600, 3700, 3800]},
+    {"kind": "seam", "at": "77,4", "box": [77, 2, 78, 13], "worst": 24, "frames": [3700, 3800, 4100, 4200, 4300]},
+    {"kind": "seam", "at": "77,24", "box": [77, 24, 78, 37], "worst": 28, "frames": [3800, 4100, 4200, 4300]},
+    {"kind": "seam", "at": "62,55", "box": [62, 55, 68, 56], "worst": 14, "frames": [3800, 3900, 4000, 4100, 4300]},
+    {"kind": "seam", "at": "64,103", "box": [64, 103, 66, 117], "worst": 26, "frames": [3900]}
+  ]
+}

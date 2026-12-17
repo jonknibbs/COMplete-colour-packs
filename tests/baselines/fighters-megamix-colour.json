@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "1800": {"coverage": 100.0, "pens": "28E00434", "ramps": {"clear": 27811, "text": 4189}, "rgba": "9AB8E829", "seam": 0, "strays": 0},
+    "2200": {"coverage": 100.0, "pens": "D170108F", "ramps": {"akira": 22291, "banner": 8061, "clear": 1648}, "rgba": "EA05F2C7", "seam": 425, "strays": 0},
+    "2400": {"coverage": 100.0, "pens": "260E7CFA", "ramps": {"bahn": 22601, "banner": 9288, "clear": 111}, "rgba": "777666B8", "seam": 378, "strays": 0},
+    "2600": {"coverage": 100.0, "pens": "0D5740C0", "ramps": {"banner": 9000, "clear": 1193, "pai": 21807}, "rgba": "77FE2DE7", "seam": 365, "strays": 0},
+    "2800": {"coverage": 100.0, "pens": "0F1A558D", "ramps": {"banner": 8541, "candy": 23459}, "rgba": "68D84D36", "seam": 485, "strays": 0},
+    "3000": {"coverage": 100.0, "pens": "EA2C6905", "ramps": {"banner": 8000, "clear": 185, "lion": 23815}, "rgba": "8B7A1A44", "seam": 447, "strays": 0},
+    "3200": {"coverage": 100.0, "pens": "864BC2AB", "ramps": {"banner": 8640, "sanman": 23360}, "rgba": "DA7910AC", "seam": 446, "strays": 0},
+    "3400": {"coverage": 100.0, "pens": "B7C4A0A4", "ramps": {"banner": 8974, "clear": 1734, "jacky": 21292}, "rgba": "04B2D483", "seam": 367, "strays": 0},
+    "3600": {"coverage": 100.0, "pens": "A91D891E", "ramps": {"banner": 8414, "clear": 62, "mahler": 23524}, "rgba": "88F47092", "seam": 492, "strays": 0},
+    "3800": {"coverage": 100.0, "pens": "49997EDE", "ramps": {"clear": 9552, "logo": 22448}, "rgba": "1B4817A1", "seam": 0, "strays": 0}
+  },
+  "issues": [
+    {"kind": "seam", "at": "0,6", "box": [0, 6, 199, 19], "worst": 205, "frames": [2100, 2200, 2400, 2500, 2600, 2800, 2900, 3000, 3100, 3200, 3300, 3400, 3500, 3600]},
+    {"kind": "seam", "at": "0,116", "box": [0, 115, 199, 155], "worst": 257, "frames": [2100, 2200, 2500, 2600, 2800, 2900, 3000, 3100, 3200, 3300, 3400, 3500, 3600]},
+    {"kind": "seam", "at": "130,6", "box": [100, 6, 199, 18], "worst": 215, "frames": [2300, 2400, 2700, 2800, 3100, 3200]},
+    {"kind": "seam", "at": "130,116", "box": [100, 116, 199, 152], "worst": 244, "frames": [2300, 2400, 2700, 2800]}
+  ]
+}

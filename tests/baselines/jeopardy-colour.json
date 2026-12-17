@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "4600": {"coverage": 100.0, "pens": "4758530B", "ramps": {"backdrop": 2112, "big-text": 134, "button": 1224, "clue-text": 60, "lit-cell": 1219, "logo": 510, "monitor": 26741}, "rgba": "77463672", "seam": 88, "strays": 0},
+    "4700": {"coverage": 100.0, "pens": "41F22252", "ramps": {"backdrop": 2112, "big-text": 175, "button": 1224, "clue-text": 139, "lit-cell": 1169, "logo": 403, "monitor": 26778}, "rgba": "467EAF8A", "seam": 150, "strays": 0},
+    "5950": {"coverage": 100.0, "pens": "71CF3F74", "ramps": {"Podium-2": 2221, "backdrop": 6104, "clue-text": 239, "face": 4938, "logo": 795, "monitor": 6168, "podium": 6967, "podium-3": 3971, "podium-4": 597}, "rgba": "B29B7D08", "seam": 596, "strays": 0}
+  },
+  "issues": [
+    {"kind": "seam", "at": "1,23", "box": [1, 23, 199, 53], "worst": 388, "frames": [4600, 4900, 5100, 5200, 5300, 5400, 5600, 5800, 5950]},
+    {"kind": "seam", "at": "134,147", "box": [0, 99, 199, 159], "worst": 429, "frames": [4600, 4700, 4800, 4900, 5100, 5200, 5300, 5400, 5600, 5800, 5950]},
+    {"kind": "seam", "at": "103,23", "box": [103, 23, 133, 24], "worst": 62, "frames": [4700, 4800]},
+    {"kind": "seam", "at": "103,119", "box": [54, 109, 147, 130], "worst": 428, "frames": [4700, 4900, 5100]},
+    {"kind": "stray", "at": "152,84", "box": [152, 84, 152, 84], "worst": 1, "frames": [5200]},
+    {"kind": "stray", "at": "160,84", "box": [160, 84, 160, 84], "worst": 1, "frames": [5200]},
+    {"kind": "stray", "at": "168,84", "box": [168, 84, 168, 84], "worst": 1, "frames": [5200]},
+    {"kind": "stray", "at": "176,84", "box": [176, 84, 176, 84], "worst": 1, "frames": [5200]},
+    {"kind": "stray", "at": "184,84", "box": [184, 84, 184, 84], "worst": 1, "frames": [5200]},
+    {"kind": "stray", "at": "192,84", "box": [192, 84, 192, 84], "worst": 1, "frames": [5200]},
+    {"kind": "seam", "at": "2,65", "box": [2, 65, 6, 91], "worst": 54, "frames": [5200, 5300, 5800, 5950]},
+    {"kind": "seam", "at": "120,65", "box": [120, 65, 123, 83], "worst": 30, "frames": [5200, 5300, 5800, 5950]},
+    {"kind": "seam", "at": "198,71", "box": [180, 71, 199, 91], "worst": 62, "frames": [5200, 5300, 5800, 5950]},
+    {"kind": "seam", "at": "75,73", "box": [75, 73, 78, 91], "worst": 38, "frames": [5200, 5300, 5800, 5950]},
+    {"kind": "seam", "at": "147,74", "box": [147, 74, 169, 84], "worst": 50, "frames": [5200, 5300, 5800, 5950]},
+    {"kind": "seam", "at": "50,76", "box": [50, 76, 51, 91], "worst": 32, "frames": [5200, 5300, 5800, 5950]},
+    {"kind": "stray", "at": "64,105", "box": [64, 105, 65, 106], "worst": 1, "frames": [5400, 5600]},
+    {"kind": "stray", "at": "74,105", "box": [74, 105, 75, 106], "worst": 1, "frames": [5400, 5600]},
+    {"kind": "stray", "at": "114,105", "box": [114, 105, 115, 106], "worst": 1, "frames": [5400, 5600]}
+  ]
+}

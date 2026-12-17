@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "1300": {"coverage": 100.0, "pens": "14E1A3EA", "ramps": {"frame": 31831, "frog": 169}, "rgba": "2CEE2DBF", "seam": 37, "strays": 0},
+    "1600": {"coverage": 100.0, "pens": "E928E9E4", "ramps": {"digits": 181, "font": 2403, "frame": 29416}, "rgba": "27D75383", "seam": 0, "strays": 0},
+    "2100": {"coverage": 100.0, "pens": "0C6C2815", "ramps": {"font": 369, "frame": 4238, "logo": 1175, "logo-halo": 1262, "title-croc": 1200, "title-frog": 9071, "title-ground": 14685}, "rgba": "4BB4F694", "seam": 30, "strays": 1},
+    "2300": {"coverage": 100.0, "pens": "972A3091", "ramps": {"digits": 19, "font": 1341, "frame": 10500, "frog": 86, "logo": 1167, "watermark": 18887}, "rgba": "1BAA0D28", "seam": 14, "strays": 0},
+    "2600": {"coverage": 100.0, "pens": "5B84D836", "ramps": {"frame": 32000}, "rgba": "51F0F5A6", "seam": 0, "strays": 0},
+    "2800": {"coverage": 100.0, "pens": "6713F6EA", "ramps": {"frame": 32000}, "rgba": "6830920A", "seam": 0, "strays": 0},
+    "3200": {"coverage": 100.0, "pens": "E26D2D56", "ramps": {"digits": 38, "font": 1368, "frame": 10575, "watermark": 20019}, "rgba": "297A040A", "seam": 0, "strays": 0},
+    "3800": {"coverage": 100.0, "pens": "4F8DA62E", "ramps": {"digits": 102, "fly": 75, "font": 1427, "frog": 319, "hedge": 5049, "hud": 1380, "log": 1667, "race-car": 638, "road": 8273, "truck": 365, "turtle": 351, "verge": 6290, "water": 5548, "yellow-car": 516}, "rgba": "22A28E27", "seam": 770, "strays": 0},
+    "4400": {"coverage": 100.0, "pens": "E0BD2A6A", "ramps": {"digits": 102, "font": 1427, "frog": 298, "hedge": 5428, "hud": 1380, "log": 1625, "race-car": 736, "road": 8140, "snake": 56, "truck": 572, "turtle": 569, "verge": 6201, "water": 5122, "yellow-car": 344}, "rgba": "0A9C1909", "seam": 770, "strays": 0}
+  },
+  "issues": [
+    {"kind": "stray", "at": "38,144", "box": [38, 144, 40, 144], "worst": 1, "frames": [2000, 2100]},
+    {"kind": "seam", "at": "0,63", "box": [0, 63, 199, 64], "worst": 400, "frames": [3600, 3700, 3800, 3900, 4000, 4100, 4200, 4300, 4400]},
+    {"kind": "seam", "at": "0,127", "box": [0, 127, 199, 128], "worst": 370, "frames": [3600, 3700, 3800, 3900, 4000, 4100, 4200, 4300, 4400]}
+  ]
+}

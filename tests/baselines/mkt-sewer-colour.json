@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "400": {"coverage": 100.0, "pens": "FE471DB2", "ramps": {"bar": 1988, "blood": 49, "cyrax": 911, "font": 788, "hud": 242, "misc": 764, "sektor": 889, "sewer": 25753, "street": 616}, "rgba": "2D0A402E", "seam": 0, "strays": 2},
+    "500": {"coverage": 100.0, "pens": "CE15CB47", "ramps": {"bar": 1982, "cyrax": 862, "font": 788, "hud": 248, "misc": 764, "sektor": 852, "sewer": 26058, "street": 446}, "rgba": "F9D02568", "seam": 0, "strays": 1},
+    "1100": {"coverage": 100.0, "pens": "549A0862", "ramps": {"bar": 1988, "cyrax": 917, "female": 425, "font": 738, "hud": 406, "menu": 8, "sewer": 26473, "street": 1045}, "rgba": "1B7E5FC9", "seam": 0, "strays": 1}
+  },
+  "issues": [
+    {"kind": "stray", "at": "7,80", "box": [7, 80, 8, 81], "worst": 1, "frames": [400]},
+    {"kind": "stray", "at": "22,92", "box": [22, 92, 22, 92], "worst": 1, "frames": [400, 700]},
+    {"kind": "stray", "at": "50,91", "box": [50, 91, 50, 91], "worst": 1, "frames": [500, 900]},
+    {"kind": "stray", "at": "41,28", "box": [41, 28, 42, 29], "worst": 1, "frames": [600]},
+    {"kind": "stray", "at": "32,46", "box": [32, 46, 33, 46], "worst": 1, "frames": [600]},
+    {"kind": "stray", "at": "8,51", "box": [8, 51, 10, 52], "worst": 1, "frames": [600]},
+    {"kind": "stray", "at": "50,53", "box": [50, 53, 53, 53], "worst": 1, "frames": [600]},
+    {"kind": "stray", "at": "24,57", "box": [24, 57, 24, 57], "worst": 1, "frames": [600]},
+    {"kind": "stray", "at": "51,61", "box": [51, 61, 51, 61], "worst": 1, "frames": [600]},
+    {"kind": "stray", "at": "46,68", "box": [46, 68, 48, 70], "worst": 1, "frames": [600]},
+    {"kind": "stray", "at": "33,78", "box": [33, 78, 34, 79], "worst": 1, "frames": [600]},
+    {"kind": "stray", "at": "45,78", "box": [45, 78, 47, 79], "worst": 1, "frames": [600]},
+    {"kind": "stray", "at": "35,87", "box": [35, 87, 35, 87], "worst": 1, "frames": [600, 1100]},
+    {"kind": "stray", "at": "5,59", "box": [5, 59, 5, 59], "worst": 1, "frames": [700]},
+    {"kind": "stray", "at": "52,103", "box": [52, 103, 52, 106], "worst": 1, "frames": [800]},
+    {"kind": "stray", "at": "162,91", "box": [162, 91, 163, 93], "worst": 1, "frames": [1000]},
+    {"kind": "stray", "at": "42,96", "box": [42, 96, 42, 96], "worst": 1, "frames": [1000]}
+  ]
+}

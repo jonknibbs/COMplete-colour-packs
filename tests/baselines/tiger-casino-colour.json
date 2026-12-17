@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "150": {"coverage": 100.0, "pens": "2F6E4AE6", "ramps": {"card": 9978, "chrome": 3058, "felt": 18964}, "rgba": "71527B92", "seam": 0, "strays": 0},
+    "900": {"coverage": 100.0, "pens": "8C9177F9", "ramps": {"card": 4362, "cardback": 410, "felt": 5034, "layout": 5065, "logo": 8781, "tiger": 8348}, "rgba": "14EC77AC", "seam": 0, "strays": 4},
+    "1500": {"coverage": 100.0, "pens": "D59F31DD", "ramps": {"bar": 16, "card": 7919, "cardback": 2023, "chip": 539, "dino": 126, "felt": 4237, "gold": 10502, "layout": 2, "panel": 6636}, "rgba": "A1E31D0C", "seam": 102, "strays": 0},
+    "2850": {"coverage": 100.0, "pens": "09BEB777", "ramps": {"felt": 274, "gold": 1497, "layout": 18349, "panel": 1518, "wheel": 10362}, "rgba": "B0384545", "seam": 277, "strays": 0},
+    "3000": {"coverage": 100.0, "pens": "646FFA08", "ramps": {"card": 4592, "felt": 230, "gold": 971, "layout": 26207}, "rgba": "F6DFE96E", "seam": 34, "strays": 0},
+    "3300": {"coverage": 100.0, "pens": "182B0EDC", "ramps": {"coin": 477, "felt": 274, "gold": 1497, "layout": 12647, "panel": 1518, "wheel": 15587}, "rgba": "9D5ABD31", "seam": 112, "strays": 0}
+  },
+  "issues": [
+    {"kind": "stray", "at": "188,32", "box": [188, 32, 188, 32], "worst": 1, "frames": [250]},
+    {"kind": "stray", "at": "74,64", "box": [74, 64, 75, 65], "worst": 1, "frames": [900]},
+    {"kind": "stray", "at": "61,71", "box": [61, 71, 61, 71], "worst": 1, "frames": [900, 950]},
+    {"kind": "stray", "at": "154,71", "box": [154, 71, 154, 71], "worst": 1, "frames": [900]},
+    {"kind": "stray", "at": "169,71", "box": [169, 71, 169, 71], "worst": 1, "frames": [900]},
+    {"kind": "stray", "at": "116,34", "box": [116, 34, 116, 35], "worst": 1, "frames": [950]},
+    {"kind": "stray", "at": "137,71", "box": [137, 71, 138, 71], "worst": 1, "frames": [950]},
+    {"kind": "seam", "at": "1,140", "box": [1, 139, 20, 159], "worst": 146, "frames": [1050, 1150, 1250, 1350, 1450, 1500, 1550]},
+    {"kind": "seam", "at": "119,30", "box": [119, 30, 120, 38], "worst": 18, "frames": [2750, 2850, 3150, 3250, 3300]},
+    {"kind": "seam", "at": "76,68", "box": [75, 68, 120, 88], "worst": 125, "frames": [2750, 2850, 3150]},
+    {"kind": "seam", "at": "0,81", "box": [0, 81, 62, 88], "worst": 134, "frames": [2750, 2850, 3150, 3250, 3300]},
+    {"kind": "stray", "at": "87,86", "box": [87, 86, 87, 86], "worst": 1, "frames": [3050]}
+  ]
+}

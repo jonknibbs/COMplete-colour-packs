@@ -1,0 +1,26 @@
+description = "Centipede colour pack, UPDATED graphics (toggled on the main menu), then play with infinite lives, firing."
+cart = "1A041FF0"  # Centipede (1999) (71-755)
+colour_pack = "centipede.gcpack"
+cheats = ["centipede/infinite-lives"]
+tap = ["700:30:40:30"]
+press = ["2820:up:4", "2860:up:4", "2900:up:4", "2940:up:4", "2980:up:4", "3030:a:4", "3080:down:4", "3120:down:4", "3160:down:4", "3200:down:4", "3240:down:4", "3300:a:5", "3420:a:5", "3600:a:5:300:12"]
+
+[[check]]
+frame = 2800  # main menu, before the toggle
+not_blank = true
+hash = "E86E2F7B"
+
+[[check]]
+frame = 3100  # options with UPDATED chosen
+not_blank = true
+hash = "2E519349"
+
+[[check]]
+frame = 3800  # play, updated graphics
+not_blank = true
+hash = "EA01C606"
+
+[[check]]
+frame = 4800  # play, later
+not_blank = true
+hash = "6FBDF0E9"

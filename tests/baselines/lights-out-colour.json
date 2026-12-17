@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "1600": {"coverage": 100.0, "pens": "CE98AC79", "ramps": {"copyright": 32000}, "rgba": "1EE5B512", "seam": 0, "strays": 0},
+    "1800": {"coverage": 100.0, "pens": "2DB1924B", "ramps": {"lit": 4640, "surround": 9728, "unlit": 17632}, "rgba": "396D3444", "seam": 0, "strays": 0},
+    "2100": {"coverage": 100.0, "pens": "0C9FDB37", "ramps": {"button": 648, "lit": 6875, "logo": 4904, "surround": 16071, "unlit": 3502}, "rgba": "9794BC54", "seam": 0, "strays": 0},
+    "3000": {"coverage": 100.0, "pens": "12F47492", "ramps": {"button": 1469, "panel": 7108, "surround": 5406, "text": 191, "unlit": 17826}, "rgba": "F24717FA", "seam": 314, "strays": 0}
+  },
+  "issues": [
+    {"kind": "seam", "at": "156,1", "box": [156, 1, 157, 157], "worst": 314, "frames": [2300, 3000]}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "checks": {
+    "105": {"coverage": 100.0, "pens": "8F0ABA2C", "ramps": {"font": 19114, "screen": 12886}, "rgba": "C7D857F5", "seam": 0, "strays": 0},
+    "200": {"coverage": 100.0, "pens": "222A4079", "ramps": {"font": 17959, "screen": 14041}, "rgba": "E4B23C86", "seam": 0, "strays": 0},
+    "400": {"coverage": 100.0, "pens": "BEFCF75D", "ramps": {"font": 22601, "screen": 9399}, "rgba": "17262DDF", "seam": 0, "strays": 0}
+  },
+  "issues": [
+  ]
+}

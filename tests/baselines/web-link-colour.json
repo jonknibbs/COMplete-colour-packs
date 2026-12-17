@@ -1,0 +1,9 @@
+{
+  "checks": {
+    "1650": {"coverage": 100.0, "pens": "F181534D", "ramps": {"glow": 32000}, "rgba": "B7D2D6A2", "seam": 0, "strays": 0},
+    "1930": {"coverage": 100.0, "pens": "9B0880FB", "ramps": {"glow": 32000}, "rgba": "6846C368", "seam": 0, "strays": 0},
+    "2400": {"coverage": 100.0, "pens": "17EE87ED", "ramps": {"glow": 30016, "message": 1984}, "rgba": "3CAF3F22", "seam": 0, "strays": 0}
+  },
+  "issues": [
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "checks": {
+    "700": {"coverage": 100.0, "pens": "F8F3EF92", "ramps": {"figure": 1042, "hud": 8737, "station": 2829, "street": 17392, "text": 2000}, "rgba": "A64BCCE1", "seam": 0, "strays": 0}
+  },
+  "issues": [
+  ]
+}

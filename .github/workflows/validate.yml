@@ -1,0 +1,25 @@
+name: Validate packs
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Check pack structure and the README table
+        run: python tools/validate.py
+      - name: Check the tools compile
+        run: python -m py_compile tools/validate.py tools/release.py tools/screenshots.py tools/social_preview.py tools/judge.py tools/review.py tools/check.py tools/emulator.py tools/colourize/colourize.py packs/indy-500.gen.py
+      - name: Test the review judge
+        run: python -m unittest discover -s tools -p "test_*.py"
+      - name: Build the release zip
+        run: python tools/release.py v0.0.0-ci

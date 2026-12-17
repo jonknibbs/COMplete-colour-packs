@@ -1,0 +1,16 @@
+# Review flags judged and accepted, so tools/review.py stops raising them.
+# An accepted issue never makes a scenario `look`; the review still lists it
+# as accepted, with its reason.
+#
+# [[accept]]
+# scenario = "fighters-megamix-*"   # scenario name; * and ? match anything
+# kind = "stray"                    # stray, seam or coverage
+# at = ["184,18", "190,18"]         # optional: x,y of the issue (within 6 px)
+# frames = "100-1900"               # optional: only if every frame is in this range
+# max = 2                           # optional (stray, seam): largest size in px
+# min_coverage = 80.0               # coverage: accepted down to this
+# reason = "health-bar end caps, 1 px; accepted 2026-12-09"
+#
+# Issues that are only known (recorded by `review.py --bless`) are not raised
+# again either, but have no reason. Accept an issue here when it is a decision,
+# not a backlog item.

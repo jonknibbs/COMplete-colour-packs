@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "2600": {"coverage": 100.0, "pens": "F180BA54", "ramps": {"duke": 3141, "fire": 133, "title-cloud": 27333, "weapon": 1393}, "rgba": "37286E26", "seam": 0, "strays": 0},
+    "2800": {"coverage": 100.0, "pens": "4758E217", "ramps": {"font": 227, "frame": 17872, "logo": 8000, "menu-text": 5901}, "rgba": "AA1AB8EF", "seam": 0, "strays": 0},
+    "3200": {"coverage": 100.0, "pens": "0B4F5AD0", "ramps": {"black": 244, "font": 7344, "frame": 16412, "logo": 8000}, "rgba": "CCBF1030", "seam": 0, "strays": 0},
+    "3800": {"coverage": 100.0, "pens": "00E8D1FA", "ramps": {"cutscene": 32000}, "rgba": "259B452C", "seam": 0, "strays": 0},
+    "4300": {"coverage": 100.0, "pens": "C5AE422C", "ramps": {"armour": 224, "brick": 20857, "brute": 832, "env": 894, "font": 640, "hud": 4160, "pigcop": 363, "trooper": 3179, "weapon": 851}, "rgba": "F59F2AC0", "seam": 0, "strays": 2}
+  },
+  "issues": [
+    {"kind": "stray", "at": "66,34", "box": [66, 34, 67, 36], "worst": 1, "frames": [4300]},
+    {"kind": "stray", "at": "128,79", "box": [128, 79, 128, 79], "worst": 1, "frames": [4300]}
+  ]
+}

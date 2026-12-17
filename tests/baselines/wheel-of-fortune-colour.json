@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "1500": {"coverage": 100.0, "pens": "FA3FAE35", "ramps": {"gold": 6400, "heading": 8785, "stage": 16815}, "rgba": "ED0B5BD4", "seam": 106, "strays": 0},
+    "2100": {"coverage": 100.0, "pens": "6E1171FF", "ramps": {"board": 6240, "font": 4674, "gold": 3200, "key": 9600, "panel": 3646, "plate": 1280, "tile": 3360}, "rgba": "885335F6", "seam": 0, "strays": 0},
+    "2180": {"coverage": 100.0, "pens": "DA71E782", "ramps": {"board": 2564, "font": 2080, "gold": 1295, "key": 937, "lose-a-turn": 1928, "panel": 5137, "plate": 1280, "tile": 2738, "w250": 1568, "w400": 1568, "wheel": 10905}, "rgba": "07E5516E", "seam": 336, "strays": 1},
+    "2300": {"coverage": 100.0, "pens": "14FA56AF", "ramps": {"board": 2564, "font": 2080, "free-spin": 1568, "gold": 1295, "key": 937, "lose-a-turn": 2148, "panel": 5137, "plate": 1280, "tile": 2518, "w250": 1568, "wheel": 10905}, "rgba": "DD0B134C", "seam": 336, "strays": 1},
+    "2500": {"coverage": 100.0, "pens": "B09B4652", "ramps": {"board": 6254, "font": 7354, "gold": 3200, "key": 9600, "panel": 2246, "tile": 3346}, "rgba": "27A71C63", "seam": 0, "strays": 0}
+  },
+  "issues": [
+    {"kind": "seam", "at": "31,43", "box": [31, 43, 38, 44], "worst": 16, "frames": [1500]},
+    {"kind": "seam", "at": "64,43", "box": [61, 30, 76, 57], "worst": 56, "frames": [1500, 2180, 2200, 2300, 2400]},
+    {"kind": "seam", "at": "124,43", "box": [124, 30, 138, 57], "worst": 56, "frames": [1500, 2180, 2200, 2300, 2400]},
+    {"kind": "seam", "at": "161,43", "box": [161, 43, 170, 44], "worst": 20, "frames": [1500]},
+    {"kind": "seam", "at": "42,95", "box": [42, 95, 49, 96], "worst": 16, "frames": [1500]},
+    {"kind": "stray", "at": "99,99", "box": [99, 99, 99, 99], "worst": 1, "frames": [2180, 2200, 2300, 2400]},
+    {"kind": "seam", "at": "5,30", "box": [5, 30, 6, 57], "worst": 56, "frames": [2180, 2200, 2300, 2400]},
+    {"kind": "seam", "at": "193,30", "box": [193, 30, 194, 57], "worst": 56, "frames": [2180, 2200, 2300, 2400]}
+  ]
+}

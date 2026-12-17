@@ -1,0 +1,36 @@
+description = "Centipede colour pack from boot, CLASSIC graphics: game.com splash, copyright, title after the Atari cabinet art, main menu, then play with infinite lives, firing."
+cart = "1A041FF0"  # Centipede (1999) (71-755)
+colour_pack = "centipede.gcpack"
+cheats = ["centipede/infinite-lives"]
+tap = ["700:30:40:30"]
+press = ["2820:a:5", "2940:a:5", "3100:a:5:300:12"]
+
+[[check]]
+frame = 1200  # game.com splash
+not_blank = true
+hash = "14E1A3EA"
+
+[[check]]
+frame = 1600  # Atari and Tiger copyright
+not_blank = true
+hash = "10D392EE"
+
+[[check]]
+frame = 2100  # title: Atari cabinet art
+not_blank = true
+hash = "687EA0BF"
+
+[[check]]
+frame = 2800  # main menu
+not_blank = true
+hash = "E86E2F7B"
+
+[[check]]
+frame = 3400  # play
+not_blank = true
+hash = "F7130EE9"
+
+[[check]]
+frame = 4400  # play, later
+not_blank = true
+hash = "BA7F0423"

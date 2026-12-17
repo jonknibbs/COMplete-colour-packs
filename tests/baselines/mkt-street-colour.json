@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "200": {"coverage": 100.0, "pens": "DA8359BF", "ramps": {"bar": 1963, "font": 797, "hud": 166, "misc": 825, "ninja": 700, "pavement": 12917, "rayden": 1158, "street": 13474}, "rgba": "E7F155A2", "seam": 0, "strays": 1},
+    "700": {"coverage": 100.0, "pens": "965D7182", "ramps": {"bar": 1963, "font": 876, "hud": 186, "misc": 825, "ninja": 748, "pavement": 13317, "rayden": 710, "street": 13375}, "rgba": "265207A0", "seam": 24, "strays": 1},
+    "1100": {"coverage": 100.0, "pens": "50FB4BD6", "ramps": {"bar": 1963, "font": 765, "hud": 193, "misc": 127, "ninja": 838, "pavement": 13636, "rayden": 999, "street": 13479}, "rgba": "078A0F51", "seam": 44, "strays": 0}
+  },
+  "issues": [
+    {"kind": "stray", "at": "48,106", "box": [48, 106, 48, 106], "worst": 1, "frames": [200, 600]},
+    {"kind": "stray", "at": "53,146", "box": [53, 146, 53, 147], "worst": 1, "frames": [700]},
+    {"kind": "seam", "at": "189,4", "box": [189, 4, 190, 12], "worst": 18, "frames": [900, 1000, 1100]},
+    {"kind": "seam", "at": "175,81", "box": [175, 81, 187, 82], "worst": 26, "frames": [900, 1000, 1100]}
+  ]
+}

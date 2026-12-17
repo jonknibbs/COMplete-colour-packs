@@ -1,0 +1,36 @@
+description = "Wheel of Fortune colour pack from boot: HOW MANY CONTESTANTS?, the first puzzle board, the wheel spinning in front of the navy board, and T guessed once it stops. Boots from cold because colour tags do not survive a state load."
+cart = "048347A0"  # Wheel of Fortune (1997) (71-523)
+colour_pack = "wheel-of-fortune.gcpack"
+# Launch and pick one contestant (as fixtures wheel-of-fortune-menu and -board), SPIN, then type T.
+tap = ["700:30:40:30", "1520:30:112:10", "1700:95:125:10", "2110:25:104:6"]
+type = ['2160:t']
+
+[[check]]
+frame = 1500   # HOW MANY CONTESTANTS?
+not_blank = true
+hash = "FA3FAE35"
+rgba_hash = "ED0B5BD4"
+
+[[check]]
+frame = 2100   # first puzzle board, SPIN/BUY/SOLVE keyboard
+not_blank = true
+hash = "6E1171FF"
+rgba_hash = "885335F6"
+
+[[check]]
+frame = 2180   # wheel spinning over the navy board and gold keyboard bar
+not_blank = true
+hash = "DA71E782"
+rgba_hash = "07E5516E"
+
+[[check]]
+frame = 2300   # wheel still spinning
+not_blank = true
+hash = "14FA56AF"
+rgba_hash = "DD0B134C"
+
+[[check]]
+frame = 2500   # T on the board once the wheel stops
+not_blank = true
+hash = "B09B4652"
+rgba_hash = "27A71C63"

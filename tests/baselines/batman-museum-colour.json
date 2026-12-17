@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "200": {"coverage": 100.0, "pens": "AFD1E8D8", "ramps": {"batman": 1188, "clear": 420, "gangster": 909, "hockey-thug": 1027, "hud": 582, "metal": 919, "museum": 21990, "street": 4965}, "rgba": "C18BDD36", "seam": 282, "strays": 1}
+  },
+  "issues": [
+    {"kind": "stray", "at": "59,12", "box": [59, 12, 60, 12], "worst": 1, "frames": [200]},
+    {"kind": "seam", "at": "0,133", "box": [0, 133, 93, 134], "worst": 188, "frames": [200]},
+    {"kind": "seam", "at": "109,133", "box": [109, 133, 117, 134], "worst": 18, "frames": [200]},
+    {"kind": "seam", "at": "162,133", "box": [162, 133, 199, 134], "worst": 76, "frames": [200]}
+  ]
+}

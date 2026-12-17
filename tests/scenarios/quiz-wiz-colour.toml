@@ -1,0 +1,35 @@
+description = "Quiz Wiz colour pack from boot: copyright in yellow on deep purple, the attract cartoons, the purple title oval with yellow lettering, and HOW MANY PLAYERS."
+cart = "0E018F6A"  # Quiz Wiz - Cyber Trivia (1997) (71-524)
+colour_pack = "quiz-wiz.gcpack"
+tap = ["1200:30:40:60"]
+press = ["2400:a:5", "2800:a:5"]
+
+[[check]]
+frame = 1600  # copyright, drawn by the kernel
+not_blank = true
+rgba_hash = "909A2111"
+hash = "3B510725"
+
+[[check]]
+frame = 2200  # attract
+not_blank = true
+rgba_hash = "EEE31F7E"
+hash = "3ED54B83"
+
+[[check]]
+frame = 2400  # attract
+not_blank = true
+rgba_hash = "5BF93DD0"
+hash = "443234A7"
+
+[[check]]
+frame = 2600  # title
+not_blank = true
+rgba_hash = "7318F5FD"
+hash = "6BA35928"
+
+[[check]]
+frame = 3000  # how many players
+not_blank = true
+rgba_hash = "49BD4D49"
+hash = "07DCAF10"

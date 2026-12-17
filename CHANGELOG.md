@@ -1,0 +1,77 @@
+# Changelog
+
+## Unreleased
+
+- Scenarios name their cartridge by the CRC-32 of its file
+  (`cart = "8B4A63F9"  # Sonic Jam ...`) instead of its file name, so a
+  renamed dump still runs. They need a COMplete build newer than v0.2.1.
+
+## v0.1.2
+
+One pack fix, still for COMplete v0.1.0 or later; checked on v0.2.1.
+
+- Centipede: the title's game.com logo is coloured letter by letter, with no
+  lilac box around it, and the title's corners and borders now match on
+  both sides.
+- The colour scenarios moved here from the emulator (`tests/scenarios/`), so
+  a pack change and its new test hashes are in the same repository.
+  `tools/check.py` runs them; it needs COMplete v0.2.0 or later.
+- `tools/screenshots.py` re-renders the README screenshots with the current
+  packs. Castlevania, The Lost World and Scrabble's screenshots are updated.
+- `tools/review.py` gives each scenario a verdict (`same`, `new`, `pack`,
+  `drift` or `look`) against recorded baselines and an accept list, so a
+  review needs no images unless something got worse.
+- Five scenarios have new frame hashes for COMplete v0.2.1 (Fighters MegaMix,
+  Henry and three Mortal Kombat Trilogy stages), which plays those games
+  slightly differently; their colours are unchanged.
+
+### Known issues
+
+- Sonic Jam: the character-select arrows show inside green boxes, because
+  they share artwork with the Emerald Hill slope.
+- Sonic Jam: for a few frames of the title intro, the screen is navy above
+  line 124 and black below it.
+
+## v0.1.1
+
+Fixes from a frame-by-frame visual review of every pack, still for COMplete
+v0.1.0 or later. No new packs; 14 of the 23 change.
+
+- CastleVania: Symphony of the Night (Prototype): the splash and Konami
+  copyright are white like the LCD, with no white boxes around the logo;
+  menu buttons, story drop capitals, room caption and HUD digits coloured.
+- Fighters MegaMix: the attract roll's backdrop matches the title's sky blue,
+  so no tinted boxes show behind the fighters.
+- Frogger: the crocodile jaws and FROGGER logo are traced cleanly; the logo
+  halo is darker.
+- Indy 500: the car colours no longer spill onto lettering and smoke.
+- Lights Out and Quiz Wiz - Cyber Trivia: the copyright screen is coloured.
+- The Lost World: Jurassic Park: the trail and nest backdrops are coloured,
+  and the character-select portraits no longer show as tinted boxes.
+- Monopoly: the title's four logo copies match (no flashing red blocks); the
+  fly-in background, Chance card and a property deed are fixed.
+- Scrabble: the board's lower half matches its upper half, including the
+  centre double-word square; the pause menu's corners are parchment.
+- Mortal Kombat Trilogy, Resident Evil 2, Tiger Casino and Williams Arcade
+  Classics: assorted smaller fixes.
+- `tools/review.py` replays the colour scenarios and writes a visual review
+  page: each frame as LCD and in colour, with maps of uncoloured pixels and
+  colour seams.
+
+## v0.1.0
+
+The first release: a colour pack for every Game.com cartridge, for COMplete
+v0.1.0 or later.
+
+- 23 packs: Batman and Robin, CastleVania: Symphony of the Night (Prototype),
+  Centipede, Duke Nukem 3D, Fighters MegaMix, Frogger, Game.com Internet,
+  Henry, Indy 500, Jeopardy!, Lights Out, The Lost World: Jurassic Park,
+  Monopoly, Mortal Kombat Trilogy, Quiz Wiz - Cyber Trivia, Resident Evil 2,
+  Scrabble, Sonic Jam, Tiger Casino, Tiger Web Link, Wheel of Fortune,
+  Wheel of Fortune 2 and Williams Arcade Classics.
+- Each colours at least 95 % of every screen checked by the emulator's colour
+  scenarios.
+- The release zip names each pack by its cartridge CRC, so extracting it into
+  COMplete's `colour-packs` folder installs them all.
+- `tools/colourize` builds packs from specs and headless runs;
+  `tools/validate.py` checks pack structure.

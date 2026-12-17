@@ -1,0 +1,18 @@
+description = "Mortal Kombat Trilogy colour pack on the sewer stage: gold Cyrax against Jade (blue, she shares the female ninja sprites, win pose included), green walls, and the wall behind FIGHT! restored in sewer green."
+fixture = "mkt-sewer"
+colour_pack = "mortal-kombat-trilogy.gcpack"
+
+[[check]]
+frame = 400  # Cyrax punches Sektor
+not_blank = true
+hash = "FE471DB2"
+
+[[check]]
+frame = 500  # Cyrax and Sektor fight before the restored wall
+not_blank = true
+hash = "CE15CB47"
+
+[[check]]
+frame = 1100  # round 2 fight
+not_blank = true
+hash = "549A0862"

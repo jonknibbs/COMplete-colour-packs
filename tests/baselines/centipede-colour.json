@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "1200": {"coverage": 100.0, "pens": "14E1A3EA", "ramps": {"field": 6030, "frame": 14519, "logo": 10861, "mushroom": 590}, "rgba": "A293625D", "seam": 0, "strays": 0},
+    "1600": {"coverage": 100.0, "pens": "10D392EE", "ramps": {"frame": 7977, "logo": 3851, "mushroom": 777, "text": 8106, "watermark": 11289}, "rgba": "9EFBE7F2", "seam": 0, "strays": 0},
+    "2100": {"coverage": 100.0, "pens": "687EA0BF", "ramps": {"logo": 856, "title-creature": 15082, "title-ground": 8113, "title-logo": 7949}, "rgba": "5E1776F7", "seam": 0, "strays": 0},
+    "2800": {"coverage": 100.0, "pens": "E86E2F7B", "ramps": {"centipede-body": 326, "frame": 7857, "heading": 2135, "logo": 3318, "mushroom": 911, "text": 6275, "watermark": 11178}, "rgba": "817B8CC1", "seam": 0, "strays": 0},
+    "3400": {"coverage": 100.0, "pens": "F7130EE9", "ramps": {"centipede-head": 999, "field": 10873, "mushroom": 18656, "spider": 180, "text": 752, "wand": 540}, "rgba": "0A694C51", "seam": 0, "strays": 0},
+    "4400": {"coverage": 100.0, "pens": "BA7F0423", "ramps": {"centipede-head": 500, "field": 10752, "mushroom": 17968, "spider": 1517, "text": 723, "wand": 540}, "rgba": "8B99F84A", "seam": 0, "strays": 0}
+  },
+  "issues": [
+  ]
+}

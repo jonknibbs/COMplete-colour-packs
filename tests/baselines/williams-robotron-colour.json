@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "100": {"coverage": 98.2, "pens": "A11C6822", "ramps": {"electrode": 1690, "family": 744, "grunt": 8304, "laser": 72, "rlaser": 3196, "rplayer": 32, "space": 11731, "text": 5655}, "rgba": "A72590D2", "seam": 0, "strays": 0},
+    "600": {"coverage": 100.0, "pens": "2638C485", "ramps": {"electrode": 1528, "family": 700, "grunt": 6979, "laser": 72, "rlaser": 2138, "rplayer": 32, "space": 14320, "text": 6231}, "rgba": "0F0E39A1", "seam": 0, "strays": 0},
+    "1200": {"coverage": 100.0, "pens": "70DFDC2D", "ramps": {"space": 24674, "text": 7326}, "rgba": "4E580CC3", "seam": 0, "strays": 0},
+    "1300": {"coverage": 100.0, "pens": "A7EB9A15", "ramps": {"space": 340, "t-robotron": 25534, "williams-w": 6126}, "rgba": "7594A1A2", "seam": 56, "strays": 0}
+  },
+  "issues": [
+    {"kind": "seam", "at": "7,69", "box": [7, 69, 13, 70], "worst": 14, "frames": [1300]},
+    {"kind": "seam", "at": "27,69", "box": [27, 69, 33, 70], "worst": 14, "frames": [1300]},
+    {"kind": "seam", "at": "167,69", "box": [167, 69, 173, 70], "worst": 14, "frames": [1300]},
+    {"kind": "seam", "at": "187,69", "box": [187, 69, 193, 70], "worst": 14, "frames": [1300]}
+  ]
+}

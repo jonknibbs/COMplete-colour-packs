@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "2800": {"coverage": 100.0, "pens": "94A9BDB4", "ramps": {"cyrax": 924, "female": 1008, "gold": 1848, "jade": 924, "kahn": 924, "menu": 433, "mileena": 972, "misc": 69, "motaro": 924, "nightwolf": 1008, "ninja": 1577, "rain": 924, "rayden": 1008, "sektor": 924, "selbg": 18533}, "rgba": "14660B71", "seam": 354, "strays": 0}
+  },
+  "issues": [
+    {"kind": "seam", "at": "59,3", "box": [59, 3, 113, 4], "worst": 110, "frames": [2800]},
+    {"kind": "seam", "at": "142,3", "box": [142, 3, 169, 4], "worst": 56, "frames": [2800]},
+    {"kind": "seam", "at": "48,39", "box": [48, 39, 54, 40], "worst": 14, "frames": [2800]},
+    {"kind": "seam", "at": "129,54", "box": [129, 54, 130, 59], "worst": 12, "frames": [2800]},
+    {"kind": "seam", "at": "129,70", "box": [129, 70, 130, 99], "worst": 60, "frames": [2800]},
+    {"kind": "seam", "at": "45,72", "box": [45, 72, 54, 84], "worst": 41, "frames": [2800]},
+    {"kind": "seam", "at": "147,72", "box": [147, 72, 158, 92], "worst": 61, "frames": [2800]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "2800": {"coverage": 100.0, "pens": "E86E2F7B", "ramps": {"centipede-body": 326, "frame": 7857, "heading": 2135, "logo": 3318, "mushroom": 911, "text": 6275, "watermark": 11178}, "rgba": "817B8CC1", "seam": 0, "strays": 0},
+    "3100": {"coverage": 100.0, "pens": "2E519349", "ramps": {"centipede-body": 423, "frame": 7014, "heading": 1356, "logo": 4848, "mushroom": 298, "text": 6748, "watermark": 11313}, "rgba": "5B92764F", "seam": 0, "strays": 0},
+    "3800": {"coverage": 100.0, "pens": "EA01C606", "ramps": {"centipede-body": 1498, "centipede-head": 828, "field": 6616, "mushroom": 20148, "spider": 1055, "text": 1159, "wand": 696}, "rgba": "872F8484", "seam": 0, "strays": 0},
+    "4800": {"coverage": 100.0, "pens": "6FBDF0E9", "ramps": {"centipede-body": 1764, "centipede-head": 153, "field": 10286, "mushroom": 16584, "spider": 1215, "text": 1159, "wand": 839}, "rgba": "90766A46", "seam": 0, "strays": 0}
+  },
+  "issues": [
+    {"kind": "stray", "at": "28,39", "box": [28, 39, 28, 39], "worst": 1, "frames": [3000]},
+    {"kind": "stray", "at": "81,41", "box": [81, 41, 81, 41], "worst": 1, "frames": [4200]}
+  ]
+}

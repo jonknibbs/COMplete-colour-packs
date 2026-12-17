@@ -1,0 +1,18 @@
+description = "Mortal Kombat Trilogy colour pack on the Pit stage: mauve Shao Kahn against Noob Saibot (green, he shares the ninja sprites) under the stone bridge."
+fixture = "mkt-pit"
+colour_pack = "mortal-kombat-trilogy.gcpack"
+
+[[check]]
+frame = 150  # JADE WINS over Reptile under the bridge
+not_blank = true
+hash = "CF18A72E"
+
+[[check]]
+frame = 750  # Reptile and Jade before the stone wall
+not_blank = true
+hash = "D6139029"
+
+[[check]]
+frame = 1500  # round 2, Reptile and Jade at the wall (DANGER)
+not_blank = true
+hash = "C2B1D786"

@@ -1,0 +1,40 @@
+description = "Sonic Jam colour pack from boot: copyright, title ribbon, game select, character select, then Sonic 3 level 1 running right past rings, a Rhinobot and a spring."
+cart = "8B4A63F9"  # Sonic Jam (1998) (71-734)
+colour_pack = "sonic-jam.gcpack"
+tap = ["1200:30:40:60"]
+press = ["2150:a:10", "2450:a:10", "2650:a:10", "3100:right:300", "3500:right:600", "3700:a:10", "4200:a:10"]
+
+[[check]]
+frame = 1600  # Sega and Tiger copyright
+not_blank = true
+hash = "E5C9FB2B"
+
+[[check]]
+frame = 2100  # title: SONIC JAM ribbon, GAMESTART
+not_blank = true
+hash = "CCA72294"
+
+[[check]]
+frame = 2400  # game select
+not_blank = true
+hash = "D3E2CBA0"
+
+[[check]]
+frame = 2500  # character select
+not_blank = true
+hash = "8F2952C7"
+
+[[check]]
+frame = 2700  # level 1, standing
+not_blank = true
+hash = "6E167508"
+
+[[check]]
+frame = 3400  # running right
+not_blank = true
+hash = "61168A80"
+
+[[check]]
+frame = 4300  # further into level 1
+not_blank = true
+hash = "003467BB"

@@ -1,0 +1,10 @@
+{
+  "checks": {
+    "100": {"coverage": 100.0, "pens": "BF0D0A6B", "ramps": {"buzzard": 1110, "cab-joust": 77, "egg": 16, "ostrich": 694, "platform": 12230, "rock": 8696, "space": 8340, "spawn": 815, "text": 22}, "rgba": "9CF6350F", "seam": 76, "strays": 0},
+    "1000": {"coverage": 100.0, "pens": "FA2E30A7", "ramps": {"buzzard": 3251, "cab-joust": 77, "egg": 16, "ostrich": 96, "platform": 11855, "rock": 8504, "space": 8179, "text": 22}, "rgba": "74875ECF", "seam": 53, "strays": 0},
+    "2700": {"coverage": 100.0, "pens": "70DFDC2D", "ramps": {"space": 24674, "text": 7326}, "rgba": "4E580CC3", "seam": 0, "strays": 0}
+  },
+  "issues": [
+    {"kind": "seam", "at": "103,136", "box": [103, 136, 124, 143], "worst": 76, "frames": [100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700]}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "checks": {
+    "300": {"coverage": 100.0, "pens": "33F64417", "ramps": {"clear": 7939, "icon": 4002, "menu": 20059}, "rgba": "41D268EF", "seam": 0, "strays": 0}
+  },
+  "issues": [
+  ]
+}

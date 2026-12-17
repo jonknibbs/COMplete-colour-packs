@@ -1,0 +1,22 @@
+description = "Quiz Wiz colour pack on a question: white BIOS-font text on deep purple inside the yellow and magenta frame, then the answer after typing C."
+fixture = "quiz-wiz-question"
+colour_pack = "quiz-wiz.gcpack"
+type = ['10:c\n']
+
+[[check]]
+frame = 105  # first question, C highlighted
+not_blank = true
+rgba_hash = "C7D857F5"
+hash = "8F0ABA2C"
+
+[[check]]
+frame = 200  # after answering C
+not_blank = true
+rgba_hash = "E4B23C86"
+hash = "222A4079"
+
+[[check]]
+frame = 400
+not_blank = true
+rgba_hash = "17262DDF"
+hash = "BEFCF75D"

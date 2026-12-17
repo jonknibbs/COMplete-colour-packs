@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "100": {"coverage": 100.0, "pens": "51C458BE", "ramps": {"connect": 585, "keys": 4281, "paper": 7447, "space": 19687}, "rgba": "14F64DB6", "seam": 0, "strays": 0},
+    "450": {"coverage": 100.0, "pens": "C186038E", "ramps": {"space": 32000}, "rgba": "B9F22E98", "seam": 0, "strays": 0},
+    "600": {"coverage": 100.0, "pens": "902555FB", "ramps": {"keys": 270, "paper": 18770, "space": 12960}, "rgba": "D5C8902B", "seam": 0, "strays": 0},
+    "1950": {"coverage": 100.0, "pens": "C346F2F1", "ramps": {"keys": 17024, "paper": 14976}, "rgba": "71C15669", "seam": 0, "strays": 0},
+    "2250": {"coverage": 100.0, "pens": "30305EDB", "ramps": {"keys": 4352, "paper": 27648}, "rgba": "789B8A1B", "seam": 0, "strays": 0}
+  },
+  "issues": [
+  ]
+}

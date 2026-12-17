@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "60": {"coverage": 100.0, "pens": "5ECF1683", "ramps": {"board": 13873, "button": 399, "double-letter": 1176, "double-word": 784, "parchment": 4745, "score": 5078, "tile": 3883, "title": 556, "triple-letter": 588, "triple-word": 392, "trumpet": 526}, "rgba": "1A4C28D0", "seam": 1364, "strays": 0},
+    "1250": {"coverage": 100.0, "pens": "B6E462B5", "ramps": {"board": 6323, "button": 756, "double-letter": 420, "double-word": 322, "parchment": 12046, "score": 2362, "tile": 8248, "title": 556, "triple-letter": 196, "triple-word": 245, "trumpet": 526}, "rgba": "4C998D77", "seam": 1799, "strays": 1}
+  },
+  "issues": [
+    {"kind": "seam", "at": "2,1", "box": [1, 1, 130, 141], "worst": 1342, "frames": [60, 160, 260, 460, 560, 660, 760, 1060, 1160, 1250]},
+    {"kind": "seam", "at": "1,140", "box": [1, 140, 130, 141], "worst": 238, "frames": [60, 160, 260, 460, 560, 660, 760, 1060]},
+    {"kind": "seam", "at": "142,133", "box": [142, 129, 196, 143], "worst": 135, "frames": [160, 260, 460, 560, 660, 760, 1060, 1160, 1250]},
+    {"kind": "seam", "at": "102,140", "box": [102, 140, 130, 141], "worst": 56, "frames": [160, 260]},
+    {"kind": "stray", "at": "181,89", "box": [181, 89, 181, 91], "worst": 1, "frames": [1160, 1250]},
+    {"kind": "seam", "at": "167,32", "box": [167, 32, 198, 114], "worst": 200, "frames": [1160, 1250]}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "150": {"coverage": 100.0, "pens": "CF18A72E", "ramps": {"bar": 1991, "female": 1036, "font": 1258, "hud": 191, "misc": 901, "ninja": 577, "pit": 19968, "street": 6078}, "rgba": "1C3E74A8", "seam": 0, "strays": 1},
+    "750": {"coverage": 100.0, "pens": "D6139029", "ramps": {"bar": 1991, "female": 764, "font": 737, "hud": 188, "misc": 302, "ninja": 838, "pit": 25400, "street": 1780}, "rgba": "9B497900", "seam": 0, "strays": 1},
+    "1500": {"coverage": 100.0, "pens": "C2B1D786", "ramps": {"bar": 1991, "blood": 24, "female": 727, "font": 816, "hud": 197, "misc": 897, "ninja": 819, "pit": 20739, "street": 5790}, "rgba": "AD3B9893", "seam": 0, "strays": 0}
+  },
+  "issues": [
+    {"kind": "stray", "at": "46,119", "box": [46, 119, 46, 119], "worst": 1, "frames": [150, 550]},
+    {"kind": "stray", "at": "111,109", "box": [111, 109, 112, 109], "worst": 1, "frames": [250, 350, 450, 550]},
+    {"kind": "stray", "at": "139,109", "box": [139, 109, 140, 109], "worst": 1, "frames": [650]},
+    {"kind": "stray", "at": "60,138", "box": [60, 138, 60, 140], "worst": 1, "frames": [650]},
+    {"kind": "stray", "at": "150,109", "box": [150, 109, 151, 109], "worst": 1, "frames": [750]},
+    {"kind": "stray", "at": "161,109", "box": [161, 109, 162, 109], "worst": 1, "frames": [850]},
+    {"kind": "stray", "at": "61,122", "box": [61, 122, 61, 125], "worst": 1, "frames": [850]},
+    {"kind": "stray", "at": "172,109", "box": [172, 109, 173, 109], "worst": 1, "frames": [950]},
+    {"kind": "stray", "at": "184,109", "box": [184, 109, 185, 109], "worst": 1, "frames": [1050]}
+  ]
+}

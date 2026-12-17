@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "50": {"coverage": 100.0, "pens": "ECD60751", "ramps": {"backdrop": 21405, "button": 4905, "logo": 5690}, "rgba": "D02487DF", "seam": 0, "strays": 0},
+    "350": {"coverage": 100.0, "pens": "37E5A1B1", "ramps": {"backdrop": 11985, "button": 9724, "toy": 10291}, "rgba": "9FD5B507", "seam": 472, "strays": 0},
+    "850": {"coverage": 100.0, "pens": "23B45E26", "ramps": {"backdrop": 13217, "button": 7575, "toy": 11208}, "rgba": "23FCCD89", "seam": 446, "strays": 0},
+    "1600": {"coverage": 100.0, "pens": "BA5BCC9B", "ramps": {"board": 7212, "button": 595, "dialog": 4300, "panel": 6605, "tile": 13288}, "rgba": "AAA6624D", "seam": 320, "strays": 0},
+    "2200": {"coverage": 100.0, "pens": "7FC2FB77", "ramps": {"board": 8416, "button": 595, "panel": 6241, "red": 364, "tile": 16384}, "rgba": "1CDE6F07", "seam": 378, "strays": 0},
+    "2450": {"coverage": 100.0, "pens": "7D5AED39", "ramps": {"board": 5455, "button": 595, "dialog": 6612, "panel": 4084, "paper": 7725, "red": 91, "tile": 7438}, "rgba": "D2BA71FE", "seam": 184, "strays": 0}
+  },
+  "issues": [
+    {"kind": "seam", "at": "9,8", "box": [9, 0, 199, 159], "worst": 362, "frames": [250, 350, 450, 750, 850, 950, 1050, 1150, 1450, 1550, 1600, 1950, 2050, 2200, 2350, 2450]},
+    {"kind": "seam", "at": "15,150", "box": [0, 143, 133, 151], "worst": 126, "frames": [250, 350, 450, 850, 950, 1050]},
+    {"kind": "seam", "at": "88,150", "box": [88, 150, 133, 151], "worst": 82, "frames": [350, 850, 950]},
+    {"kind": "seam", "at": "191,150", "box": [191, 150, 197, 151], "worst": 14, "frames": [1150]}
+  ]
+}

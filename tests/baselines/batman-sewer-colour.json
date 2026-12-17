@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "200": {"coverage": 100.0, "pens": "75AF267D", "ramps": {"batman": 873, "clear": 1076, "gangster": 13, "hud": 692, "metal": 189, "punk": 405, "sewer": 25502, "street": 3250}, "rgba": "11319190", "seam": 80, "strays": 112}
+  },
+  "issues": [
+    {"kind": "stray", "at": "75,3", "box": [75, 3, 75, 3], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "83,3", "box": [83, 3, 83, 3], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "91,3", "box": [91, 3, 91, 3], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "99,3", "box": [99, 3, 100, 3], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "63,7", "box": [63, 7, 63, 7], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "71,11", "box": [71, 11, 71, 11], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "79,11", "box": [79, 11, 79, 11], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "99,11", "box": [99, 11, 100, 11], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "30,19", "box": [30, 19, 30, 19], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "87,24", "box": [87, 24, 87, 24], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "95,24", "box": [95, 24, 95, 24], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "41,25", "box": [41, 25, 41, 25], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "49,25", "box": [49, 25, 49, 25], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "57,25", "box": [57, 25, 59, 26], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "58,35", "box": [58, 35, 58, 35], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "60,43", "box": [60, 43, 60, 43], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "148,44", "box": [148, 44, 148, 44], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "49,45", "box": [49, 45, 49, 45], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "162,45", "box": [162, 45, 162, 45], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "170,45", "box": [170, 45, 170, 45], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "111,48", "box": [111, 48, 111, 48], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "168,53", "box": [168, 53, 170, 54], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "114,55", "box": [114, 55, 114, 55], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "184,67", "box": [184, 67, 184, 67], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "172,104", "box": [172, 104, 172, 104], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "107,109", "box": [107, 109, 107, 109], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "172,112", "box": [172, 112, 172, 112], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "150,113", "box": [150, 113, 150, 113], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "156,122", "box": [156, 122, 156, 122], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "126,129", "box": [126, 129, 126, 129], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "148,132", "box": [148, 132, 148, 132], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "156,132", "box": [156, 132, 156, 132], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "138,140", "box": [138, 140, 138, 140], "worst": 1, "frames": [200]},
+    {"kind": "stray", "at": "124,146", "box": [124, 146, 124, 146], "worst": 1, "frames": [200]},
+    {"kind": "seam", "at": "61,9", "box": [61, 9, 85, 26], "worst": 80, "frames": [200]}
+  ]
+}
