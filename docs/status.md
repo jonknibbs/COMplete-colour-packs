@@ -57,8 +57,8 @@ that already had an image): **Settings → General → Social preview**, below
 ## Follow-ups
 
 - Optional: fix Sonic Jam's two open issues (above) in the desktop Colourizer.
-- The Unreleased changelog entry (scenarios by CRC-32) needs a COMplete
-  release newer than v0.2.1; name that version in the next release's notes.
+- `internet-colour` frame 2250 has a new hash on the v0.2.6 development build
+  (`drift`, colours fine); re-bless it once that version is released.
 
 ## Known traps
 

@@ -154,7 +154,7 @@ git clone https://github.com/jonknibbs/COMplete-colour-packs.git
 Each pack's scenarios are in [`tests/scenarios/`](tests/scenarios) (`<game>-colour.toml`, in
 the emulator's [scenario format](https://github.com/jonknibbs/COMplete/blob/main/emulator/tests/scenarios/README.md)).
 They run with the emulator's `gc-cli`, so they need the COMplete checkout beside
-this repository (newer than v0.2.1: scenarios name their cartridge by CRC-32) with its release
+this repository (v0.2.2 or later: scenarios name their cartridge by CRC-32) with its release
 `gc-cli` built, and the ROMs:
 
 ```sh
