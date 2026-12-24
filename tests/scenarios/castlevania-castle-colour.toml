@@ -1,4 +1,4 @@
-description = "Castlevania SotN prototype colour pack in play: Alucard walks from the forest through the lilac Entrance hall (green zombies, red candles) and the stone corridor (tan rock pile) down to the lower room's teal gremlin."
+description = "Castlevania SotN prototype colour pack in play: Alucard walks from the forest through the Entrance hall (red drapes, garden windows, green zombies, blue candle flames) and the mauve brick corridor (violet-grey rock pile) down to the lower room's orange merman."
 fixture = "castlevania-level1"
 colour_pack = "castlevania-sotn-proto.gcpack"
 press = ["0:right:2700", "100:b:10:120:22", "3000:left:450"]
@@ -14,11 +14,16 @@ not_blank = true
 hash = "4C425F9E"
 
 [[check]]
+frame = 1050  # Entrance hall: window on the garden, red drapes, silver-haired Alucard
+not_blank = true
+hash = "97A3E677"
+
+[[check]]
 frame = 2625  # corridor rock pile
 not_blank = true
 hash = "9E6367B5"
 
 [[check]]
-frame = 3325  # lower room, fire-spitting gremlin
+frame = 3325  # lower room, fire-spitting merman
 not_blank = true
 hash = "29CAF5CE"

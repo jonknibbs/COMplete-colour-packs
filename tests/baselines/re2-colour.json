@@ -1,14 +1,14 @@
 {
   "checks": {
-    "1650": {"coverage": 100.0, "pens": "D4E40E80", "ramps": {"eye": 8090, "gator": 165, "logo": 5280, "station": 101, "text": 18364}, "rgba": "4514C0AF", "seam": 0, "strays": 0},
-    "1950": {"coverage": 100.0, "pens": "6B3DF80A", "ramps": {"eye": 17259, "gator": 165, "logo": 5280, "text": 9296}, "rgba": "156EDD38", "seam": 0, "strays": 0},
-    "2250": {"coverage": 100.0, "pens": "8D3C054B", "ramps": {"figure": 400, "photo": 26600, "text": 5000}, "rgba": "D2CBC705", "seam": 0, "strays": 0},
-    "2400": {"coverage": 100.0, "pens": "8D3C054B", "ramps": {"figure": 400, "photo": 26600, "text": 5000}, "rgba": "D2CBC705", "seam": 0, "strays": 0},
-    "2700": {"coverage": 100.0, "pens": "F1EA42AB", "ramps": {"photo": 5000, "text": 5000, "virus": 22000}, "rgba": "DBA0333E", "seam": 0, "strays": 0},
-    "3150": {"coverage": 100.0, "pens": "B174EAD5", "ramps": {"badge": 22000, "photo": 5000, "text": 5000}, "rgba": "67750E7D", "seam": 0, "strays": 0},
-    "3450": {"coverage": 100.0, "pens": "3AD62075", "ramps": {"photo": 27000, "text": 5000}, "rgba": "D95373AD", "seam": 0, "strays": 0},
-    "3750": {"coverage": 100.0, "pens": "4D6F4CB4", "ramps": {"photo": 27000, "text": 5000}, "rgba": "60F12034", "seam": 0, "strays": 0},
-    "4350": {"coverage": 100.0, "pens": "912FE25D", "ramps": {"eye": 16392, "gator": 165, "logo": 5280, "text": 10163}, "rgba": "CB48D102", "seam": 0, "strays": 0}
+    "1650": {"coverage": 100.0, "pens": "D4E40E80", "ramps": {"eye": 27016, "text": 4984}, "rgba": "B2D4F049", "seam": 0, "strays": 0},
+    "1950": {"coverage": 100.0, "pens": "6B3DF80A", "ramps": {"eye": 22704, "text": 9296}, "rgba": "FD952257", "seam": 0, "strays": 0},
+    "2250": {"coverage": 100.0, "pens": "8D3C054B", "ramps": {"concrete": 22000, "photo": 5000, "text": 5000}, "rgba": "68517B52", "seam": 0, "strays": 0},
+    "2400": {"coverage": 100.0, "pens": "8D3C054B", "ramps": {"concrete": 22000, "photo": 5000, "text": 5000}, "rgba": "68517B52", "seam": 0, "strays": 0},
+    "2700": {"coverage": 100.0, "pens": "F1EA42AB", "ramps": {"photo": 5000, "text": 5000, "virus": 22000}, "rgba": "21B5689F", "seam": 0, "strays": 0},
+    "3150": {"coverage": 100.0, "pens": "B174EAD5", "ramps": {"badge": 22000, "photo": 5000, "text": 5000}, "rgba": "0A288DB8", "seam": 0, "strays": 0},
+    "3450": {"coverage": 100.0, "pens": "3AD62075", "ramps": {"photo": 27000, "text": 5000}, "rgba": "C768ED27", "seam": 0, "strays": 0},
+    "3750": {"coverage": 100.0, "pens": "4D6F4CB4", "ramps": {"blast": 2700, "night": 19116, "photo": 5184, "text": 5000}, "rgba": "7C7CBC36", "seam": 18, "strays": 0},
+    "4350": {"coverage": 100.0, "pens": "912FE25D", "ramps": {"eye": 21837, "text": 10163}, "rgba": "6809FA93", "seam": 0, "strays": 0}
   },
   "issues": [
     {"kind": "stray", "at": "27,37", "box": [27, 37, 28, 39], "worst": 1, "frames": [1850]}

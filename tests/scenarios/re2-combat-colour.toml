@@ -1,0 +1,29 @@
+description = "Resident Evil 2 colour pack in play: Leon in blue shoots the grey-green zombie officer, walks past the teal car and the lit restaurant into the brick alley, and opens the inventory."
+fixture = "re2-title"
+colour_pack = "resident-evil-2.gcpack"
+press = ["30:a:6", "80:right:20", "110:c:500", "130:a:6:25:20", "640:left:21", "720:up:500", "1240:d:8"]
+
+[[check]]
+frame = 250  # Leon aims at the zombie officer
+not_blank = true
+hash = "A5D71B7A"
+
+[[check]]
+frame = 600  # the officer dead on the ground
+not_blank = true
+hash = "3BEC1906"
+
+[[check]]
+frame = 900  # second street view: wrecked car, restaurant, barricade
+not_blank = true
+hash = "9779186F"
+
+[[check]]
+frame = 1200  # brick alley beside the street
+not_blank = true
+hash = "9F6439B6"
+
+[[check]]
+frame = 1300  # inventory: Leon's portrait, handgun
+not_blank = true
+hash = "6D04ACF7"

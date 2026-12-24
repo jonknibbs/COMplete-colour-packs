@@ -14,7 +14,7 @@ not_blank = true
 hash = "6B3DF80A"
 
 [[check]]
-frame = 2250  # grey zombie close-up, Raccoon City caption
+frame = 2250  # grey-green zombie close-up, Raccoon City caption
 not_blank = true
 hash = "8D3C054B"
 

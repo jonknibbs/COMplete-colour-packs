@@ -1,0 +1,30 @@
+description = "Duke Nukem 3D colour pack in Shrapnel City: glass shopfront, then the bar with wooden tables and stools, green bottles and brick walls over a grey floor, with troopers, enforcers and pig cops."
+fixture = "duke-shrapnel-city"
+colour_pack = "duke-nukem-3d.gcpack"
+cheats = ["duke-nukem-3d/no-damage"]
+press = ["0:up:70:100:200", "30:a:8:30:600", "15:b:8:90:200", "60:c:8:90:200", "500:d:4:900:20", "700:left:20:700:30", "1050:right:20:700:30"]
+
+[[check]]
+frame = 100  # trooper at the shopfront
+not_blank = true
+hash = "4224BCB9"
+
+[[check]]
+frame = 500  # shopfront
+not_blank = true
+hash = "83BEB6C3"
+
+[[check]]
+frame = 700  # bar: table, stool, trooper
+not_blank = true
+hash = "21D3EB69"
+
+[[check]]
+frame = 1200  # trooper, enforcer and pig cop at the bar
+not_blank = true
+hash = "20FC4BCD"
+
+[[check]]
+frame = 1500  # enforcer, pig cop, shotgun shells
+not_blank = true
+hash = "8C76BBF7"

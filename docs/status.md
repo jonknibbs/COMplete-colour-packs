@@ -67,3 +67,13 @@ that already had an image): **Settings → General → Social preview**, below
   `--blit-log`, fix with opaque paints and a shared black pen 0.
 - Packs edited in the desktop Colourizer are the source of truth;
   `colourize.py check` shows which specs still rebuild their pack exactly.
+- Resident Evil 2 never shows pen 3, and its rooms and figures are listed in ROM
+  tables (see its spec header). Only its first streets, menus and death screen
+  were checked in play after the 2026-12-24 recolour; the rest was checked in an
+  offline render.
+- Castlevania never shows pen 3 either, and its pens 1 and 2 are different tones:
+  give them different colours.
+- Fighters MegaMix's fight sprites are painted cel by cel from the ROM's tables at
+  044000 and 048000; those spec lines are machine-made.
+- Any Duke Nukem 3D room can be reached by freezing `$C0` (level) and `$C2` (room)
+  with a cheats file.

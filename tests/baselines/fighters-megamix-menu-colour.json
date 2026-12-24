@@ -1,9 +1,11 @@
 {
   "checks": {
-    "100": {"coverage": 100.0, "pens": "83999743", "ramps": {"clear": 10868, "icon": 4200, "menu": 16932}, "rgba": "96FB57DA", "seam": 0, "strays": 0},
-    "300": {"coverage": 100.0, "pens": "34477616", "ramps": {"clear": 5493, "icon": 13518, "menu": 12989}, "rgba": "2DF5710A", "seam": 0, "strays": 0},
-    "650": {"coverage": 100.0, "pens": "F24A72D5", "ramps": {"clear": 13274, "menu": 18726}, "rgba": "110F5213", "seam": 0, "strays": 0}
+    "100": {"coverage": 100.0, "pens": "83999743", "ramps": {"akira-skin": 504, "bahn-skin": 462, "candy-skin": 534, "clear": 10868, "jacky-skin": 575, "lion-skin": 550, "mahler-skin": 575, "menu": 16932, "pai-skin": 450, "sanman-shirt": 550}, "rgba": "40BF0856", "seam": 52, "strays": 0},
+    "300": {"coverage": 100.0, "pens": "34477616", "ramps": {"akira-skin": 1682, "bahn-skin": 1638, "candy-skin": 1100, "clear": 5493, "hornet": 598, "jacky-skin": 572, "janet-skin": 528, "kids-sarah": 598, "lion-skin": 1144, "mahler-skin": 1742, "menu": 12989, "pai-skin": 1672, "sanman-shirt": 1672, "siba-robe": 572}, "rgba": "675AA7C8", "seam": 0, "strays": 0},
+    "650": {"coverage": 100.0, "pens": "F24A72D5", "ramps": {"clear": 13274, "menu": 18726}, "rgba": "68445C44", "seam": 0, "strays": 0}
   },
   "issues": [
+    {"kind": "seam", "at": "71,52", "box": [71, 52, 81, 74], "worst": 40, "frames": [100]},
+    {"kind": "seam", "at": "56,73", "box": [56, 73, 61, 74], "worst": 12, "frames": [100]}
   ]
 }

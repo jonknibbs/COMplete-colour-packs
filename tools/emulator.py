@@ -3,8 +3,11 @@ scenarios (check.py, review.py)."""
 
 from __future__ import annotations
 
+import functools
 import os
+import re
 import sys
+import zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -25,6 +28,26 @@ def find_emulator(given: Path | None) -> tuple[Path, Path]:
     if not gc_cli.exists():
         sys.exit(f"{gc_cli} not found; build it with cargo build --release -p gc-cli")
     return emulator, gc_cli
+
+
+@functools.lru_cache(maxsize=None)
+def carts_by_crc(roms: Path) -> dict[str, Path]:
+    """The cartridge images in `roms` by the CRC-32 of their file."""
+    carts: dict[str, Path] = {}
+    for p in sorted(roms.iterdir()):
+        if p.suffix.lower() in (".tgc", ".bin") and p.is_file():
+            carts.setdefault(f"{zlib.crc32(p.read_bytes()):08X}", p)
+    return carts
+
+
+def find_cart(cart: str, roms: Path) -> Path:
+    """A scenario's `cart`: the CRC-32 of a cartridge in `roms`, or a file name."""
+    if re.fullmatch(r"[0-9A-Fa-f]{8}", cart):
+        found = carts_by_crc(roms).get(cart.upper())
+        if found is None:
+            sys.exit(f"no cartridge with CRC-32 {cart.upper()} in {roms}")
+        return found
+    return roms / cart  # an absolute path stays as it is
 
 
 def scenario_files(emulator: Path) -> list[Path]:

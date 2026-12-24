@@ -48,7 +48,7 @@ IMAGES = ROOT / "docs" / "images"
 SHOTS = {
     "batman-and-robin": ("batman-colour", 4300, "FE43E57E"),
     "castlevania-sotn-proto": ("castlevania-castle-colour", 524, "4C425F9E"),
-    "duke-nukem-3d": ("duke-nukem-3d-colour", 4300, "C5AE422C"),
+    "duke-nukem-3d": ("duke-nukem-3d-colour", 4300, "99ACCC55"),
     "fighters-megamix": ("fighters-megamix-fight-colour", 99, "2311536F"),
     "henry": ("henry-colour", 23, "ECD60751"),
     "indy-500": ("indy-500-colour", 2297, "DD1ED89E"),

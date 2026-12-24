@@ -52,7 +52,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 import judge
-from emulator import ROOT, find_emulator, scenario_files
+from emulator import ROOT, find_cart, find_emulator, scenario_files
 
 W, H = 200, 160
 SCALE = 3
@@ -79,8 +79,7 @@ def run_args(sc: dict, pack: Path, roms: Path) -> list[str]:
     if "fixture" in sc:
         args += ["--fixture", sc["fixture"]]
     if "cart" in sc:
-        cart = Path(sc["cart"])
-        args += ["--cart", str(cart if cart.is_absolute() else roms / cart)]
+        args += ["--cart", str(find_cart(sc["cart"], roms))]
     for key, flag in (("press", "--press"), ("tap", "--tap"), ("type", "--type"),
                       ("link_send", "--link-send"), ("patches", "--patch"),
                       ("no_patches", "--no-patch"), ("cheats", "--cheat")):
