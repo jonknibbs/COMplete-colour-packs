@@ -1,4 +1,4 @@
-description = "Resident Evil 2 colour pack in play: Leon and an officer on the slate-blue Raccoon City street, the zombie attack's blood splats and the red YOU DIED screen."
+description = "Resident Evil 2 colour pack in play: Leon in his blue vest and the zombie officer on the Raccoon City street with its red awning and lit window, the zombie attack's blood splats and the red YOU DIED screen."
 fixture = "re2-title"
 colour_pack = "resident-evil-2.gcpack"
 press = ["30:a:6"]

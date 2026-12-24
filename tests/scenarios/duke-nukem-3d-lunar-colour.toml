@@ -1,0 +1,35 @@
+description = "Duke Nukem 3D colour pack in Lunar Apocalypse: blue tech corridors, X door and end wall, with a tan-and-blue pig cop, ash-brown octabrain, olive trooper and brown enforcer that keep their colours in every frame."
+fixture = "duke-lunar-apocalypse"
+colour_pack = "duke-nukem-3d.gcpack"
+cheats = ["duke-nukem-3d/no-damage"]
+press = ["0:up:70:100:200", "30:a:8:30:600", "15:b:8:90:200", "60:c:8:90:200", "500:d:4:900:20", "700:left:20:700:30", "1050:right:20:700:30"]
+
+[[check]]
+frame = 400  # octabrain close up
+not_blank = true
+hash = "59EA9181"
+
+[[check]]
+frame = 600  # end wall and doorway
+not_blank = true
+hash = "549F1D44"
+
+[[check]]
+frame = 700  # assault trooper
+not_blank = true
+hash = "2A65EB1A"
+
+[[check]]
+frame = 1000  # side view while turning a corner
+not_blank = true
+hash = "A2455C59"
+
+[[check]]
+frame = 1200  # enforcer at the X door
+not_blank = true
+hash = "701064AC"
+
+[[check]]
+frame = 1700  # more enemies in the corridor
+not_blank = true
+hash = "BB59E670"

@@ -1,7 +1,8 @@
 {
   "checks": {
-    "700": {"coverage": 100.0, "pens": "F8F3EF92", "ramps": {"figure": 1042, "hud": 8737, "station": 2829, "street": 17392, "text": 2000}, "rgba": "A64BCCE1", "seam": 0, "strays": 0}
+    "700": {"coverage": 100.0, "pens": "F8F3EF92", "ramps": {"amber": 480, "asphalt": 5167, "hud": 8753, "jeans": 391, "leon-vest": 2829, "red": 1072, "stone": 3002, "street": 6322, "teal": 797, "text": 2000, "trousers": 483, "wood": 704}, "rgba": "FD2F4E31", "seam": 16, "strays": 1}
   },
   "issues": [
+    {"kind": "stray", "at": "192,105", "box": [192, 105, 192, 105], "worst": 1, "frames": [700]}
   ]
 }

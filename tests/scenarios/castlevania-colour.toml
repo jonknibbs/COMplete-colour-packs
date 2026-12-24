@@ -1,8 +1,13 @@
-description = "Castlevania SotN prototype colour pack from boot: game.com splash and Konami copyright on night navy, the crimson logo, the moon-and-castle menu, the Richter vs Dracula prologue, the story cinematics and the forest before the castle."
+description = "Castlevania SotN prototype colour pack from boot: game.com splash and Konami copyright on night navy, the lavender-on-red logo, the moon-and-castle menu, the Richter vs Dracula prologue, the story cinematics and the forest before the castle."
 cart = "EEC4E8E3"  # CastleVania - Symphony of the Night (Prototype)
 colour_pack = "castlevania-sotn-proto.gcpack"
 tap = ["1200:30:40:60"]
 press = ["3000:a:5", "3300:a:5", "3700:a:5:80:45"]
+
+[[check]]
+frame = 1700  # game.com logo mid-shimmer, its band in the same navy
+not_blank = true
+hash = "A44BA612"
 
 [[check]]
 frame = 1800  # game.com splash, gold copyright marks on the white bar
@@ -15,7 +20,7 @@ not_blank = true
 hash = "863E3D8F"
 
 [[check]]
-frame = 2800  # title: crimson logo, PRESS (A) BUTTON
+frame = 2800  # title: lavender logo on red, PRESS (A) BUTTON
 not_blank = true
 hash = "8DE5C043"
 
@@ -28,6 +33,16 @@ hash = "AF3A5BCE"
 frame = 3600  # prologue: Dracula's portrait and dialogue in the throne room
 not_blank = true
 hash = "C1802949"
+
+[[check]]
+frame = 5715  # Dracula throws his cloak open: red lining, brown sleeves, pale face
+not_blank = true
+hash = "98A07BD8"
+
+[[check]]
+frame = 5825  # throne room without the dialogue: curtains, skull, steps and carpet
+not_blank = true
+hash = "2DE17AA1"
 
 [[check]]
 frame = 6200  # story: the night sea

@@ -57,8 +57,8 @@ that already had an image): **Settings → General → Social preview**, below
 ## Follow-ups
 
 - Optional: fix Sonic Jam's two open issues (above) in the desktop Colourizer.
-- The Unreleased changelog entry (scenarios by CRC-32) needs a COMplete
-  release newer than v0.2.1; name that version in the next release's notes.
+- `internet-colour` frame 2250 has a new hash on the v0.2.6 development build
+  (`drift`, colours fine); re-bless it once that version is released.
 
 ## Known traps
 
@@ -67,3 +67,13 @@ that already had an image): **Settings → General → Social preview**, below
   `--blit-log`, fix with opaque paints and a shared black pen 0.
 - Packs edited in the desktop Colourizer are the source of truth;
   `colourize.py check` shows which specs still rebuild their pack exactly.
+- Resident Evil 2 never shows pen 3, and its rooms and figures are listed in ROM
+  tables (see its spec header). Only its first streets, menus and death screen
+  were checked in play after the 2026-12-24 recolour; the rest was checked in an
+  offline render.
+- Castlevania never shows pen 3 either, and its pens 1 and 2 are different tones:
+  give them different colours.
+- Fighters MegaMix's fight sprites are painted cel by cel from the ROM's tables at
+  044000 and 048000; those spec lines are machine-made.
+- Any Duke Nukem 3D room can be reached by freezing `$C0` (level) and `$C2` (room)
+  with a cheats file.

@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "250": {"coverage": 100.0, "pens": "A5D71B7A", "ramps": {"amber": 1312, "asphalt": 10364, "jeans": 760, "leon-head": 162, "leon-vest": 728, "red": 1187, "steel": 1100, "stone": 3028, "street": 9424, "teal": 794, "trousers": 759, "wood": 1908, "zombie-shirt": 118, "zombie-skin": 356}, "rgba": "2ECBF524", "seam": 105, "strays": 1},
+    "600": {"coverage": 100.0, "pens": "3BEC1906", "ramps": {"amber": 1330, "asphalt": 10614, "jeans": 759, "leon-head": 161, "leon-vest": 817, "red": 1187, "steel": 1100, "stone": 2947, "street": 9495, "teal": 794, "trousers": 502, "wood": 1904, "zombie-shirt": 15, "zombie-skin": 375}, "rgba": "CE130881", "seam": 103, "strays": 1},
+    "900": {"coverage": 100.0, "pens": "9779186F", "ramps": {"amber": 3012, "asphalt": 8664, "jeans": 492, "leon-head": 130, "leon-vest": 687, "plaster": 2361, "red": 2213, "street": 7077, "teal": 2287, "trousers": 205, "wood": 4645, "zombie-shirt": 81, "zombie-skin": 146}, "rgba": "97EAAA71", "seam": 99, "strays": 0},
+    "1200": {"coverage": 100.0, "pens": "9F6439B6", "ramps": {"amber": 1459, "asphalt": 11154, "brick": 3243, "concrete": 1099, "jeans": 277, "leon-head": 37, "leon-vest": 1021, "red": 951, "steel": 1239, "street": 2999, "teal": 2525, "wood": 5996}, "rgba": "AF5A2701", "seam": 64, "strays": 5},
+    "1300": {"coverage": 100.0, "pens": "6D04ACF7", "ramps": {"hud": 28889, "item": 2588, "leon-head": 432, "leon-vest": 20, "text": 71}, "rgba": "E8D72A6D", "seam": 48, "strays": 1}
+  },
+  "issues": [
+    {"kind": "stray", "at": "192,105", "box": [192, 105, 192, 105], "worst": 1, "frames": [250, 350, 450, 550, 600, 750]},
+    {"kind": "seam", "at": "178,32", "box": [174, 24, 189, 70], "worst": 85, "frames": [250, 350, 450, 550, 600, 750, 850, 900, 950, 1050]},
+    {"kind": "seam", "at": "32,40", "box": [32, 40, 38, 41], "worst": 14, "frames": [250, 350, 450, 550, 600, 750]},
+    {"kind": "seam", "at": "74,41", "box": [74, 41, 98, 70], "worst": 75, "frames": [250, 350, 450, 550, 600, 750, 1150, 1200]},
+    {"kind": "stray", "at": "101,81", "box": [101, 81, 101, 81], "worst": 1, "frames": [750]},
+    {"kind": "seam", "at": "132,40", "box": [132, 40, 138, 41], "worst": 14, "frames": [850, 900, 950, 1050]},
+    {"kind": "seam", "at": "176,69", "box": [176, 69, 189, 70], "worst": 28, "frames": [850]},
+    {"kind": "seam", "at": "83,117", "box": [83, 117, 89, 118], "worst": 14, "frames": [950]},
+    {"kind": "stray", "at": "47,72", "box": [47, 72, 47, 72], "worst": 1, "frames": [1150, 1200]},
+    {"kind": "stray", "at": "24,74", "box": [24, 74, 25, 74], "worst": 1, "frames": [1150, 1200]},
+    {"kind": "stray", "at": "82,79", "box": [82, 79, 82, 79], "worst": 1, "frames": [1150, 1200]},
+    {"kind": "stray", "at": "7,119", "box": [7, 119, 7, 119], "worst": 1, "frames": [1150, 1200]},
+    {"kind": "seam", "at": "144,49", "box": [144, 49, 158, 50], "worst": 30, "frames": [1150, 1200]},
+    {"kind": "seam", "at": "65,55", "box": [65, 55, 67, 62], "worst": 22, "frames": [1150, 1200]},
+    {"kind": "seam", "at": "92,88", "box": [92, 88, 105, 89], "worst": 28, "frames": [1150]},
+    {"kind": "stray", "at": "152,97", "box": [152, 97, 152, 100], "worst": 1, "frames": [1250, 1300]},
+    {"kind": "seam", "at": "13,17", "box": [13, 17, 14, 40], "worst": 48, "frames": [1250, 1300]}
+  ]
+}

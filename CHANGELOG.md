@@ -1,10 +1,39 @@
 # Changelog
 
-## Unreleased
+## v0.1.3
 
+Four packs recoloured, still for COMplete v0.1.0 or later. The other 19 are
+unchanged.
+
+- Castlevania: Symphony of the Night: recoloured after the PlayStation game,
+  with a lavender-on-red title, a throne room of red curtains and carpeted
+  stairs, a red-draped Entrance hall with garden windows, grey rock, orange
+  mermen, and Alucard in black with a red-lined cape and silver hair.
+- Duke Nukem 3D: each enemy type keeps its colours in every frame, each wall
+  texture has one colour with separate floors, and doors, crates, signs and
+  furniture are coloured.
+- Fighters MegaMix: each of the 12 fighters has their own costume and skin
+  colours in fights, portraits and menus, and the later stages have their own
+  backdrop colours. The ring ropes are red and navy.
+- Resident Evil 2: recoloured after the original game. Leon, the zombies and
+  each monster have their own colours, and rooms are coloured by material.
+  The orange zombie frame, blue portrait and red box behind the sound dialog
+  are fixed.
+- New scenarios for Duke Nukem 3D (two), Fighters MegaMix and Resident Evil 2.
+- `tools/review.py` and `tools/screenshots.py` find cartridges by CRC-32 too.
 - Scenarios name their cartridge by the CRC-32 of its file
   (`cart = "8B4A63F9"  # Sonic Jam ...`) instead of its file name, so a
-  renamed dump still runs. They need a COMplete build newer than v0.2.1.
+  renamed dump still runs. They need COMplete v0.2.2 or later.
+
+### Known issues
+
+- Resident Evil 2: blue and olive patches show briefly as the screen fades
+  after a death.
+- Duke Nukem 3D: pig cops lose their blue during the white damage flash.
+- Not yet seen in play: Resident Evil 2 beyond its first streets, Castlevania
+  beyond the lower room, Duke Nukem 3D's rocket launcher, and four of Fighters
+  MegaMix's win portraits.
+- Sonic Jam: both issues listed under v0.1.2 remain.
 
 ## v0.1.2
 

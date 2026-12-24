@@ -1,0 +1,25 @@
+description = "Fighters MegaMix colour pack beyond stage 1 (course C, no-damage cheat): Akira in blue against Lion in khaki, then Pai in teal at the grey refinery with its red A tank."
+fixture = "fighters-megamix-mode"
+colour_pack = "fighters-megamix.gcpack"
+cheats = ["fighters-megamix/no-damage"]
+press = ["20:a:5", "140:a:5", "180:down:5", "200:down:5", "400:a:4:30:350", "1115:right:14:60:160"]
+
+[[check]]
+frame = 900  # stage 1, Akira and Lion
+not_blank = true
+hash = "51D5CF70"
+
+[[check]]
+frame = 2340  # Akira and Lion at the ring post
+not_blank = true
+hash = "7F9F280C"
+
+[[check]]
+frame = 6480  # stage 2, Akira and Pai
+not_blank = true
+hash = "D6243A57"
+
+[[check]]
+frame = 6660  # refinery and the red A tank
+not_blank = true
+hash = "77B83014"
