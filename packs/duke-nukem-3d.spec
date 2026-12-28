@@ -670,11 +670,11 @@ paint s cart 48 217 122 224 162 opaque
 paint 2 cart 48 136 162 224 202 opaque
 paint s cart 48 217 162 224 202 opaque
 paint e cart 49 168 48 256 72 opaque
-paint t cart 49 246 48 256 72 opaque
+paint t cart 49 249 48 256 72 opaque
 paint e cart 49 168 72 256 96 opaque
 paint t cart 49 246 72 256 96 opaque
 paint e cart 49 168 96 256 120 opaque
-paint t cart 49 246 96 256 120 opaque
+paint t cart 49 249 96 256 120 opaque
 paint 3 cart 49 168 120 256 144 opaque
 paint t cart 49 246 120 256 144 opaque
 paint 3 cart 49 168 144 256 168 opaque
@@ -686,7 +686,6 @@ paint t cart 49 246 192 256 216 opaque
 paint k cart 49 168 216 256 240 opaque
 paint t cart 49 246 216 256 240 opaque
 paint e cart 4C 142 111 254 135 opaque
-paint t cart 4C 247 111 254 135 opaque
 paint 3 cart 4C 142 135 254 159 opaque
 paint t cart 4C 247 135 254 159 opaque
 paint k cart 4C 142 159 254 183 opaque
@@ -698,7 +697,7 @@ paint s cart 4C 247 207 254 231 opaque
 paint d cart 4C 142 231 254 255 opaque
 paint s cart 4C 247 231 254 255 opaque
 paint 2 cart 4F 73 0 185 24 opaque
-paint s cart 4F 172 0 185 24 opaque
+paint s cart 4F 177 0 185 24 opaque
 paint p cart 4F 73 47 177 71 opaque
 paint s cart 4F 164 47 177 71 opaque
 paint d cart 4F 73 71 177 95 opaque
@@ -712,31 +711,31 @@ paint s cart 4F 143 167 161 191 opaque
 paint r cart 4F 73 191 161 215 opaque
 paint s cart 4F 143 191 161 215 opaque
 paint r cart 4F 73 215 161 239 opaque
-paint s cart 4F 143 215 161 239 opaque
+paint s cart 4F 145 215 161 239 opaque
 paint r cart 50 0 0 88 24 opaque
 paint s cart 50 72 0 88 24 opaque
 paint c cart 50 0 24 88 48 opaque
-paint s cart 50 72 24 88 48 opaque
+paint s cart 50 87 24 88 48 opaque
 paint c cart 50 0 48 88 72 opaque
-paint s cart 50 72 48 88 72 opaque
+paint s cart 50 81 48 88 72 opaque
 paint p cart 50 0 72 88 96 opaque
 paint s cart 50 72 72 88 96 opaque
 paint p cart 50 0 96 88 120 opaque
 paint s cart 50 72 96 88 120 opaque
 paint p cart 50 0 120 88 144 opaque
-paint s cart 50 72 120 88 144 opaque
+paint s cart 50 81 120 88 144 opaque
 paint d cart 50 0 144 88 168 opaque
 paint s cart 50 72 144 88 168 opaque
 paint d cart 50 0 168 88 192 opaque
 paint s cart 50 72 168 88 192 opaque
 paint d cart 50 0 192 88 216 opaque
-paint s cart 50 72 192 88 216 opaque
+paint s cart 50 81 192 88 216 opaque
 paint 2 cart 50 0 216 88 240 opaque
 paint s cart 50 72 216 88 240 opaque
 paint 2 cart 50 88 0 176 24 opaque
 paint s cart 50 160 0 176 24 opaque
 paint 2 cart 50 88 24 176 48 opaque
-paint s cart 50 160 24 176 48 opaque
+paint s cart 50 169 24 176 48 opaque
 # Slices no run drew, by their place between those that were
 paint 2 cart 28 136 192 256 216 opaque
 paint p cart 28 136 144 256 168 opaque
@@ -759,7 +758,7 @@ paint 3 cart 3C 136 89 214 177 opaque
 # --- Title, menus, cutscenes ---
 paint A cart 20,21,22,23,51,52,53,54,55,56,57,7E,7F 0 0 160 200 opaque
 paint 7 cart 24 0 0 160 200 opaque
-paint 8 cart 24 0 0 40 200 opaque
+paint 8 cart 24 0 0 47 200 opaque
 paint I cart 25,26,27 0 0 160 200 opaque
 paint 6 cart 50 96 56 256 256 opaque
 paint R cart 3A 0 0 137 138 opaque
