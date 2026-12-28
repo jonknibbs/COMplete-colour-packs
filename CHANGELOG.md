@@ -1,8 +1,9 @@
 # Changelog
 
-## Unreleased
+## v0.1.4
 
-Three packs fixed after a review of their title screens and Duke Nukem 3D's doors.
+Three packs fixed after a review of their title screens and Duke Nukem 3D's
+doors, still for COMplete v0.1.0 or later. The other 20 are unchanged.
 
 - Duke Nukem 3D: doors keep one colour as Duke walks up to them. The panel
   door was steel close up and far away but wood-brown in between, and the
@@ -22,6 +23,7 @@ Three packs fixed after a review of their title screens and Duke Nukem 3D's door
 
 ### Known issues
 
+- The issues listed under v0.1.3 remain.
 - The Duke Nukem 3D scenarios, three Fighters MegaMix scenarios and one
   `internet-colour` frame no longer match their recorded frames on COMplete's
   development build, with or without these changes. They are to be
