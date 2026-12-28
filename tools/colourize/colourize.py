@@ -20,11 +20,18 @@ Spec format (UTF-8 text, `#` comments):
     cart <CRC32> <size hex>             as in a pack
     name <text>
     ramp <index> <name> <5 x r,g,b>     as in a pack
-    paint <ramp> <source> <banks> <x0> <y0> <x1> <y1> [opaque|solid]
+    paint <ramp> <source> <banks> <x0> <y0> <x1> <y1> [opaque|solid|outlined]
         Colours the non-zero pixels (all pixels with `opaque`) of a rectangle
         of 2bpp artwork in each listed 16 KiB bank (comma-separated hex).
         `solid` also colours zero pixels enclosed by the artwork (not linked to
         the rectangle's edge through zero pixels), e.g. a hollow car's body.
+        `outlined` colours only shapes drawn with a dark outline: the pixels
+        enclosed by value-3 pixels (not linked to the rectangle's edge through
+        lighter pixels) and the outlines around them. Everything else keeps
+        the ramp painted underneath, e.g. a logo drawn into its backdrop.
+        Banks joined with `+` (`0A+0B+0C`) hold one picture cut into strips,
+        laid end to end along y: `solid` and `outlined` then treat a shape cut
+        by a strip's edge as one shape.
         Coordinates are in the bank's 256x256 artwork sheet (64 bytes per row).
         Later lines win where they overlap.
     fill <ramp> <source> <offset hex> <width> <height>
@@ -183,17 +190,19 @@ def parse_spec(path: Path):
                 header.append(text)
             elif word == "paint":
                 f = text.split()
-                if len(f) not in (8, 9) or len(f) == 9 and f[8] not in ("opaque", "solid"):
-                    raise ValueError("paint <ramp> <source> <banks> <x0> <y0> <x1> <y1> [opaque|solid]")
+                if len(f) not in (8, 9) or len(f) == 9 and f[8] not in ("opaque", "solid", "outlined"):
+                    raise ValueError("paint <ramp> <source> <banks> <x0> <y0> <x1> <y1> [opaque|solid|outlined]")
                 rect = [int(v) for v in f[4:8]]
                 x0, y0, x1, y1 = rect
                 if not (0 <= x0 < x1 <= 256 and 0 <= y0 < y1 <= 256):
                     raise ValueError(f"rectangle {x0} {y0} {x1} {y1} is outside the 256x256 sheet or empty")
                 paints.append({
                     "kind": "paint", "ramp": f[1], "source": f[2],
-                    "banks": [int(b, 16) for b in f[3].split(",")],
+                    "banks": [int(b, 16) for b in f[3].replace("+", ",").split(",")],
+                    "strips": [[int(b, 16) for b in g.split("+")] for g in f[3].split(",")],
                     "rect": rect, "opaque": len(f) == 9 and f[8] == "opaque",
                     "solid": len(f) == 9 and f[8] == "solid",
+                    "outlined": len(f) == 9 and f[8] == "outlined",
                 })
             elif word == "fill":
                 f = text.split()
@@ -364,19 +373,45 @@ def ramp_char_ok(c):
     return len(c) == 1 and (c.isdigit() and c != "0" or c.isalpha())
 
 
-def outside(art: Artwork, bank: int, rect) -> set:
-    """Zero pixels of a rectangle linked to its edge through zero pixels."""
-    x0, y0, x1, y1 = rect
-    todo = [(x, y) for x in range(x0, x1) for y in (y0, y1 - 1)]
-    todo += [(x, y) for y in range(y0, y1) for x in (x0, x1 - 1)]
+def outside(value, width: int, height: int, wall) -> set:
+    """Pixels of a width x height picture linked to its edge through pixels
+    whose value is not in `wall`."""
+    todo = [(x, y) for x in range(width) for y in (0, height - 1)]
+    todo += [(x, y) for y in range(height) for x in (0, width - 1)]
     seen = set()
     while todo:
         x, y = todo.pop()
-        if (x, y) in seen or not (x0 <= x < x1 and y0 <= y < y1) or art.value(bank, x, y):
+        if (x, y) in seen or not (0 <= x < width and 0 <= y < height) or value(x, y) in wall:
             continue
         seen.add((x, y))
         todo += [(x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)]
     return seen
+
+
+def shape_mask(art: Artwork, strips, rect, outlined: bool) -> set:
+    """Pixels a `solid` or `outlined` paint colours, as (strip, x, y) in sheet
+    coordinates. `strips` are the banks of one picture, laid end to end along y."""
+    x0, y0, x1, y1 = rect
+    width, rows = x1 - x0, y1 - y0
+
+    def value(x, y):
+        return art.value(strips[y // rows], x0 + x, y0 + y % rows)
+
+    height = rows * len(strips)
+    pixels = {(x, y) for x in range(width) for y in range(height)}
+    if outlined:
+        # Enclosed pixels, then the outlines (linked value-3 pixels) touching them.
+        inside = {p for p in pixels - outside(value, width, height, {3}) if value(*p) != 3}
+        todo = list(inside)
+        while todo:
+            x, y = todo.pop()
+            for n in ((x + dx, y + dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1)):
+                if n in pixels and n not in inside and value(*n) == 3:
+                    inside.add(n)
+                    todo.append(n)
+    else:
+        inside = {p for p in pixels if value(*p)} | (pixels - outside(value, width, height, {1, 2, 3}))
+    return {(y // rows, x0 + x, y0 + y % rows) for x, y in inside}
 
 
 def cmd_build(args):
@@ -403,21 +438,23 @@ def build_pack(spec: Path, rom: Path, kernel):
             out += [p["ramp"] * p["width"]] * p["height"]
             continue
         x0, y0, x1, y1 = p["rect"]
-        for bank in p["banks"]:
-            rows = []
-            empty = outside(a, bank, p["rect"]) if p.get("solid") else None
-            for y in range(y0, y1):
-                row = "".join(
-                    p["ramp"] if p["opaque"] or a.value(bank, x, y)
-                    or empty is not None and (x, y) not in empty else "."
-                    for x in range(x0, x1))
-                rows.append(row.rstrip("."))
-            if not any(rows):
-                continue
-            start = bank * BANK + y0 * STRIDE + x0 // 4
-            pixel = f".{x0 % 4}" if x0 % 4 else ""
-            out.append(f"region {p['source']} {start:06X}{pixel} {STRIDE} {x1 - x0} {y1 - y0}")
-            out += rows
+        shaped = p["solid"] or p["outlined"]
+        for strips in p["strips"]:
+            mask = shape_mask(a, strips, p["rect"], p["outlined"]) if shaped else None
+            for strip, bank in enumerate(strips):
+                rows = []
+                for y in range(y0, y1):
+                    row = "".join(
+                        p["ramp"] if p["opaque"] or (
+                            (strip, x, y) in mask if shaped else a.value(bank, x, y)) else "."
+                        for x in range(x0, x1))
+                    rows.append(row.rstrip("."))
+                if not any(rows):
+                    continue
+                start = bank * BANK + y0 * STRIDE + x0 // 4
+                pixel = f".{x0 % 4}" if x0 % 4 else ""
+                out.append(f"region {p['source']} {start:06X}{pixel} {STRIDE} {x1 - x0} {y1 - y0}")
+                out += rows
     out += writers
     return "\n".join(out) + "\n", len(paints)
 

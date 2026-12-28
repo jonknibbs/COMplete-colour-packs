@@ -30,6 +30,8 @@ ramp S stage 15,10,60 90,40,170 90,40,170 175,115,235 255,235,170
 ramp R sunburst 20,10,70 120,50,190 120,50,190 250,190,60 255,240,170
 ramp H heading 15,10,60 130,70,20 130,70,20 235,175,35 255,240,150
 ramp A logo 120,20,20 230,150,20 230,150,20 255,220,70 20,20,90
+ramp L title-backdrop 120,20,20 230,150,20 230,150,20 255,220,70 20,30,110
+ramp Y logo-shine 120,20,20 230,150,20 230,150,20 255,220,70 255,245,200
 ramp O logo-on-sunburst 120,20,20 230,150,20 230,150,20 255,220,70 255,240,170
 ramp G gold 90,40,0 220,160,20 220,160,20 250,215,90 255,245,200
 ramp N plate 30,0,60 150,90,210 150,90,210 195,155,240 240,230,255
@@ -89,7 +91,10 @@ paint F cart 0E 0 230 64 256 opaque
 # Zooming WHEEL OF FORTUNE logo over the sunburst, and the big 2.
 paint O cart 03 70 0 248 170 opaque
 paint G cart 02 0 196 136 256
-paint A cart 02 167 0 256 200 opaque
+# Big title logo, drawn with the sunburst's rays behind it: rays, halo and outer
+# outline in the sunburst's colours, the letters as outlined shapes.
+paint R cart 02 167 0 256 200 opaque
+paint O cart 02 167 0 256 200 outlined
 paint G cart 05 0 196 120 248
 paint F cart 03 70 175 200 215 opaque
 paint B cart 04 70 0 230 140 opaque
@@ -105,9 +110,14 @@ paint F cart 08,09 70 0 226 240 opaque
 
 # --- Title strips, backdrops and headings (0A-0D) ---
 paint S cart 0A,0D 70 0 230 200 opaque
-# Title: four 50-pixel-wide screen columns; logo above screen row 76, text below.
-paint A cart 0A,0B,0C,0D 0 200 76 250 opaque
-paint 2 cart 0A,0B,0C,0D 76 200 160 250 opaque
+# Title: four 50-pixel-wide screen columns; logo above screen row 84, text below.
+# The letters' highlights are the backdrop's pixel value, so the letters are
+# painted as outlined shapes with their own lightest colour. The (R) mark's
+# ring would count as one too; it keeps the backdrop inside.
+paint L cart 0A,0B,0C,0D 0 200 84 250 opaque
+paint Y cart 0A+0B+0C+0D 0 200 84 250 outlined
+paint L cart 0D 14 232 26 244 opaque
+paint 2 cart 0A,0B,0C,0D 84 200 160 250 opaque
 paint S cart 0B,0C 70 0 230 200 opaque
 paint H cart 0B,0C 230 0 256 200 opaque
 

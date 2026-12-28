@@ -92,5 +92,11 @@ Paint those from coordinates read off the bank instead.
   pixel value 0, the same as the ground around them (Frogger's cars). Mark
   those `solid`: the enclosed zeros take the sprite's ramp and the ground
   around it keeps the ramp painted underneath (paint the ground `opaque` first).
+- **Logos drawn into a backdrop:** a logo's highlights often have the
+  backdrop's pixel value, so one ramp cannot colour both (Wheel of Fortune's
+  titles). Paint the rectangle with the backdrop's ramp `opaque`, then the
+  logo's ramp `outlined`: only shapes with a dark outline, and what they
+  enclose, take it. If the picture is cut into strips over several banks, join
+  them with `+` (`0A+0B+0C+0D`) so a letter cut by a strip's edge stays closed.
 - **Kernel artwork:** the kernel (external BIOS) holds shared artwork such as
   Sonic Jam's full-screen clear. Use `fill` for such areas.

@@ -10,7 +10,7 @@
 # Every enemy, wall and prop was classified from blit logs of all 15 levels' rooms (309 of the
 # 325 segments), not just the first level of each episode.
 #
-# Art layout: 20-23 and 51-57/7E/7F title mushroom cloud (Duke himself is a sprite in 5C), 24
+# Art layout: 20-23 and 51-57/7E/7F title mushroom cloud (Duke himself is a sprite in 5C, his arms in 6C), 24
 # menu screen, 25-27 episode intro cutscenes, 3A/3B radiation logos, 50 copyright text, 3E rows
 # 213-237 the HUD strip, 58-7D paired detail-plane banks of near enemies and first-person
 # weapons. Kernel bank 4 holds the full-screen clear and kernel bank 6 the fonts.
@@ -38,7 +38,11 @@ ramp 7 frame 6,6,10 60,65,80 130,140,155 170,180,192 215,220,230
 ramp 8 logo 8,2,2 160,25,12 245,120,30 250,175,75 255,230,120
 ramp 9 menu-text 8,5,3 170,100,15 245,190,45 250,215,105 255,245,170
 ramp A title-cloud 30,6,10 130,40,22 230,125,40 245,180,100 255,235,160
-ramp D duke 12,8,8 140,35,28 220,155,105 238,190,108 255,225,110
+# Duke on the title: red tank top, blond hair, blue jeans; his arms and guns are a second sprite (6C)
+ramp D duke-top 56,8,10 150,30,24 220,155,105 238,190,140 252,222,180
+ramp H duke-hair 12,8,8 120,80,30 235,190,80 245,210,95 255,230,120
+ramp J duke-jeans 12,16,40 44,62,124 96,124,184 140,164,210 190,205,235
+ramp E duke-arms 12,8,8 84,66,62 220,155,105 238,190,140 252,222,180
 ramp R radiation 10,8,0 120,90,8 225,185,30 240,212,90 255,240,150
 ramp K black 6,4,8 40,30,30 120,110,100 160,150,140 200,190,180
 ramp I cutscene 8,10,18 50,60,95 170,130,100 210,178,138 250,225,175
@@ -53,6 +57,7 @@ ramp M medkit 60,10,10 200,200,200 235,235,235 240,140,130 230,30,30
 ramp V armour 10,14,6 60,80,35 135,155,75 172,188,112 210,220,150
 ramp N neon 20,0,20 170,20,100 250,100,190 252,160,215 255,220,240
 ramp Q shopfront 10,8,6 75,55,40 140,155,160 178,192,198 215,230,235
+ramp g glass-far 10,8,6 62,74,84 140,155,160 178,192,198 215,230,235
 ramp X plant 4,12,4 30,85,30 100,165,65 150,198,108 200,230,150
 # Walls: concrete panels, planked concrete, ribbed metal, equipment racks, circuitry, wood panels, train
 ramp c panels 10,11,14 66,68,76 146,148,152 180,181,182 214,214,212
@@ -645,7 +650,8 @@ paint r cart 3A 137 205 241 229 opaque
 paint s cart 3A 231 205 241 229 opaque
 paint c cart 3A 137 229 241 253 opaque
 paint s cart 3A 231 229 241 253 opaque
-paint d cart 47 0 176 88 233 opaque
+# The panel door at middle distance (not an end wall): steel, as it is close up and far away
+paint 1 cart 47 0 176 88 233 opaque
 paint s cart 47 81 176 88 233 opaque
 paint u cart 47 0 233 88 255 opaque
 paint s cart 47 81 233 88 255 opaque
@@ -752,7 +758,6 @@ paint 3 cart 3C 136 89 214 177 opaque
 
 # --- Title, menus, cutscenes ---
 paint A cart 20,21,22,23,51,52,53,54,55,56,57,7E,7F 0 0 160 200 opaque
-paint D cart 5C,5D 118 92 251 160
 paint 7 cart 24 0 0 160 200 opaque
 paint 8 cart 24 0 0 40 200 opaque
 paint I cart 25,26,27 0 0 160 200 opaque
@@ -840,9 +845,11 @@ paint N cart 46 136 118 204 162 opaque
 paint N cart 46 205 32 231 122 opaque
 paint N cart 4B 196 58 256 158 opaque
 paint N cart 4F 0 92 62 130 opaque
-# Glass doors
+# Glass doors: close, middle distance and far
 paint Q cart 3A 137 0 241 67 opaque
 paint Q cart 24 160 47 254 105 opaque
+# (far away the glass is drawn in the dark tones, which the shopfront ramp keeps for its wooden frames)
+paint g cart 40 137 158 218 207 opaque
 paint X cart 21 112 247 134 256
 paint X cart 21 134 247 151 254
 paint X cart 21 229 240 254 250
@@ -901,7 +908,12 @@ paint N cart 43 80 226 134 256 opaque
 
 # --- First-person weapons and large sprites (58-7D): Duke's hands and guns by default ---
 paint W cart 58,59,5A,5B,5C,5D,5E,5F,60,61,62,63,64,65,66,67,68,69,6A,6B,6C,6D,6E,6F,70,71,72,73,74,75,76,77,78,79,7A,7B,7C,7D 0 0 256 256
-paint D cart 5C,5D 118 92 251 160
+# Title Duke (5C): hair, head, tank top, jeans; and his arms with the guns (6C), drawn over him
+paint E cart 5C,5D 118 92 136 160
+paint H cart 5C,5D 118 92 123 160
+paint D cart 5C,5D 136 92 168 160
+paint J cart 5C,5D 168 92 251 160
+paint E cart 6C,6D 0 148 59 245
 paint F cart 6C,6D 122 0 198 100
 paint F cart 66,67 0 0 105 105
 paint F cart 6E,6F 178 0 256 82

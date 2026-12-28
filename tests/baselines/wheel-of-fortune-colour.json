@@ -1,5 +1,6 @@
 {
   "checks": {
+    "1000": {"coverage": 100.0, "pens": "B5790CB1", "ramps": {"font": 14878, "logo": 7749, "logo-shine": 1772, "panel": 7601}, "rgba": "6DB66223", "seam": 0, "strays": 0},
     "1500": {"coverage": 100.0, "pens": "FA3FAE35", "ramps": {"gold": 6400, "heading": 8785, "stage": 16815}, "rgba": "ED0B5BD4", "seam": 106, "strays": 0},
     "2100": {"coverage": 100.0, "pens": "6E1171FF", "ramps": {"board": 6240, "font": 4674, "gold": 3200, "key": 9600, "panel": 3646, "plate": 1280, "tile": 3360}, "rgba": "885335F6", "seam": 0, "strays": 0},
     "2180": {"coverage": 100.0, "pens": "DA71E782", "ramps": {"board": 2564, "font": 2080, "gold": 1295, "key": 937, "lose-a-turn": 1928, "panel": 5137, "plate": 1280, "tile": 2738, "w250": 1568, "w400": 1568, "wheel": 10905}, "rgba": "07E5516E", "seam": 336, "strays": 1},
