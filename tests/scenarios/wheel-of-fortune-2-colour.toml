@@ -1,9 +1,27 @@
-description = "Wheel of Fortune 2 colour pack from boot: HOW MANY CONTESTANTS?, the first puzzle board, the wheel spinning in front of the navy board, and T guessed once it stops. Boots from cold because colour tags do not survive a state load."
+description = "Wheel of Fortune 2 colour pack from boot: the titles, HOW MANY CONTESTANTS?, the first puzzle board, the wheel spinning in front of the navy board, and T guessed once it stops. Boots from cold because colour tags do not survive a state load."
 cart = "B91E2E32"  # Wheel of Fortune 2 (1998) (71-527) [!]
 colour_pack = "wheel-of-fortune-2.gcpack"
 # Launch, past the title, pick one contestant (as fixtures wheel-of-fortune-2-menu and -board), SPIN, then type T.
 tap = ["700:30:40:30", "2400:100:80:10", "2720:30:112:10", "2900:100:125:10", "3610:25:104:6"]
 type = ['3630:t']
+
+[[check]]
+frame = 1000   # copyright title: gold logo with pale highlights on one navy backdrop
+not_blank = true
+hash = "B5790CB1"
+rgba_hash = "6DB66223"
+
+[[check]]
+frame = 1800   # logo zooming in over the sunburst
+not_blank = true
+hash = "FE66A549"
+rgba_hash = "D7DD72F4"
+
+[[check]]
+frame = 2200   # title: gold logo, cream halo and purple rays, the big 2 over the wheel
+not_blank = true
+hash = "1BD367C0"
+rgba_hash = "56C07A50"
 
 [[check]]
 frame = 2700   # HOW MANY CONTESTANTS?

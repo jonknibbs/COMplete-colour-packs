@@ -1,5 +1,32 @@
 # Changelog
 
+## Unreleased
+
+Three packs fixed after a review of their title screens and Duke Nukem 3D's doors.
+
+- Duke Nukem 3D: doors keep one colour as Duke walks up to them. The panel
+  door was steel close up and far away but wood-brown in between, and the
+  glass doors turned steel grey at a distance.
+- Duke Nukem 3D: on the title, Duke has blond hair, a red tank top and blue
+  jeans, and his arms have the same skin colour as the rest of him.
+- Wheel of Fortune 1 and 2: on the copyright title, the logo's highlights are
+  pale gold instead of the backdrop's navy, and the backdrop is one navy
+  without an edge through the bottom of FORTUNE.
+- Wheel of Fortune 2: on the main title, the rays behind the logo are purple
+  like the rest of the sunburst instead of orange, and the logo has a cream
+  halo.
+- Both Wheel of Fortune scenarios now check their title screens.
+- `colourize.py`: `paint ... outlined` colours only shapes drawn with a dark
+  outline (a logo drawn into its backdrop), and banks joined with `+` are
+  treated as one picture cut into strips.
+
+### Known issues
+
+- The Duke Nukem 3D scenarios, three Fighters MegaMix scenarios and one
+  `internet-colour` frame no longer match their recorded frames on COMplete's
+  development build, with or without these changes. They are to be
+  re-blessed once that version is released.
+
 ## v0.1.3
 
 Four packs recoloured, still for COMplete v0.1.0 or later. The other 19 are

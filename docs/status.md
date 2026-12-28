@@ -36,6 +36,13 @@ a blessed `tests/scenarios/<game>-colour.toml`.
   is navy above screen line 124 and black below it for a few frames. Its pack
   is Colourizer-edited, so that one is a fix in the desktop Colourizer.
 
+- Review 2026-12-28 of Duke Nukem 3D and both Wheel of Fortune packs: titles
+  recoloured, and Duke's doors given one colour at every distance. Every door
+  of all 15 levels was rendered at its three distances (close, middle, far:
+  three separate artworks per door type) by freezing `$C0`, `$C2`, `$C4` (lane)
+  and `$C6` (depth); only the panel door (type `01`) and the glass doors (type
+  `00`) changed colour. The Wheel of Fortune scenarios now check the titles.
+
 ## Remaining
 
 Nothing. The rollout is complete and every pack meets the >=95 % bar on its checked
@@ -57,6 +64,11 @@ that already had an image): **Settings → General → Social preview**, below
 ## Follow-ups
 
 - Optional: fix Sonic Jam's two open issues (above) in the desktop Colourizer.
+- The three Duke Nukem 3D scenarios and three Fighters MegaMix ones
+  (`-colour`, `-fight-colour`, `-stages-colour`) fail on the emulator's
+  development build for the same reason as `internet-colour` below (pen hashes
+  differ with no pack loaded); re-bless them with it. The Duke README
+  screenshot waits on that too.
 - `internet-colour` frame 2250 has a new hash on the v0.2.6 development build
   (`drift`, colours fine); re-bless it once that version is released.
 
@@ -76,4 +88,6 @@ that already had an image): **Settings → General → Social preview**, below
 - Fighters MegaMix's fight sprites are painted cel by cel from the ROM's tables at
   044000 and 048000; those spec lines are machine-made.
 - Any Duke Nukem 3D room can be reached by freezing `$C0` (level) and `$C2` (room)
-  with a cheats file.
+  with a cheats file. Freezing `$C4` and `$C6` too puts Duke in a lane at a depth.
+- An artwork that shows a door at a distance looks like an end wall in a blit
+  log. Check a door at all three distances after classifying end walls.
