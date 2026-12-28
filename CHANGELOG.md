@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Duke Nukem 3D: the lower half of the menu's 3D is orange like the rest of
+  the logo instead of steel grey.
+- Duke Nukem 3D: no grey patch at the foot of a wall where it meets the side
+  wall. The floor colour started a few rows too high on ten wall pieces, most
+  visibly on Shrapnel City's brick.
+
 ## v0.1.4
 
 Three packs fixed after a review of their title screens and Duke Nukem 3D's

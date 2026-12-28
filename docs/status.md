@@ -89,5 +89,9 @@ that already had an image): **Settings → General → Social preview**, below
   044000 and 048000; those spec lines are machine-made.
 - Any Duke Nukem 3D room can be reached by freezing `$C0` (level) and `$C2` (room)
   with a cheats file. Freezing `$C4` and `$C6` too puts Duke in a lane at a depth.
+- Duke's end-wall slices end in a floor strip whose first row differs from slice
+  to slice. Painted too high, it shows as a grey patch at the foot of the wall
+  beside a side wall (seen from the first or last lane, one to three steps from
+  the far wall).
 - An artwork that shows a door at a distance looks like an end wall in a blit
   log. Check a door at all three distances after classifying end walls.
